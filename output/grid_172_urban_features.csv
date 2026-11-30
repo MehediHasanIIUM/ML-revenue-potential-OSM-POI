@@ -1,0 +1,1753 @@
+feature_type,geometry_type,latitude,longitude,name
+intersection,Point,3.1454632,101.7034831,
+intersection,Point,3.145293,101.703844,
+intersection,Point,3.1452164,101.7042855,
+intersection,Point,3.1462565,101.7000463,
+intersection,Point,3.1424924,101.697898,
+intersection,Point,3.1452691,101.6974436,
+intersection,Point,3.1453979,101.6986095,
+intersection,Point,3.1487649,101.6970616,
+intersection,Point,3.1483172,101.6974961,
+intersection,Point,3.1474302,101.6983785,
+intersection,Point,3.1466075,101.6991418,
+intersection,Point,3.1486465,101.6994164,
+intersection,Point,3.1468086,101.6965606,
+intersection,Point,3.1451112,101.6966545,
+intersection,Point,3.1459882,101.6969691,
+intersection,Point,3.1470827,101.6971764,
+intersection,Point,3.1458856,101.6966128,
+intersection,Point,3.1473063,101.6983554,
+intersection,Point,3.1478686,101.6978162,
+intersection,Point,3.1482478,101.6974422,
+intersection,Point,3.1451911,101.6966649,
+intersection,Point,3.1453556,101.6974043,
+intersection,Point,3.1454797,101.6985947,
+intersection,Point,3.1455878,101.6990969,
+intersection,Point,3.1457401,101.6992842,
+intersection,Point,3.1443835,101.6966363,
+intersection,Point,3.1426629,101.6964936,
+intersection,Point,3.1428158,101.6986968,
+intersection,Point,3.1425772,101.6971718,
+intersection,Point,3.1479123,101.7035363,
+intersection,Point,3.1490177,101.7037482,
+intersection,Point,3.1460738,101.7002667,
+intersection,Point,3.1457002,101.6994405,
+intersection,Point,3.1461883,101.7002858,
+intersection,Point,3.1462779,101.6993022,
+intersection,Point,3.1465349,101.697904,
+intersection,Point,3.1451537,101.7044622,
+intersection,Point,3.1484943,101.7010041,
+intersection,Point,3.1461127,101.6996522,
+intersection,Point,3.1427349,101.7008163,
+intersection,Point,3.1501767,101.7046935,
+intersection,Point,3.1428409,101.699835,
+intersection,Point,3.1479331,101.6978721,
+intersection,Point,3.1490812,101.6988436,
+intersection,Point,3.1491633,101.7017245,
+intersection,Point,3.1476703,101.6981222,
+intersection,Point,3.147454,101.69664,
+intersection,Point,3.1476367,101.7033389,
+intersection,Point,3.1487034,101.6969928,
+intersection,Point,3.1468702,101.7007952,
+intersection,Point,3.1494749,101.7012107,
+intersection,Point,3.142147,101.6971403,
+intersection,Point,3.1479222,101.7030883,
+intersection,Point,3.15025,101.7046556,
+intersection,Point,3.1487492,101.7007832,
+intersection,Point,3.1484021,101.6991452,
+intersection,Point,3.1495568,101.6983364,
+intersection,Point,3.1484484,101.6983292,
+intersection,Point,3.1483006,101.6988305,
+intersection,Point,3.1485128,101.6991457,
+intersection,Point,3.1487194,101.6991871,
+intersection,Point,3.1490483,101.701408,
+intersection,Point,3.1481566,101.7007418,
+intersection,Point,3.1493932,101.7014378,
+intersection,Point,3.1498007,101.7022807,
+intersection,Point,3.1498952,101.7027681,
+intersection,Point,3.1495701,101.7022375,
+intersection,Point,3.1425186,101.7041084,
+intersection,Point,3.1492219,101.6966378,
+intersection,Point,3.1498221,101.6961492,
+intersection,Point,3.1458272,101.698601,
+intersection,Point,3.1485531,101.6994115,
+intersection,Point,3.1490308,101.6988004,
+intersection,Point,3.1493754,101.6984355,
+intersection,Point,3.1504284,101.6977661,
+intersection,Point,3.1424622,101.7043764,
+intersection,Point,3.1476104,101.6969487,
+intersection,Point,3.1418916,101.6962822,
+intersection,Point,3.1493961,101.7019429,
+intersection,Point,3.1491679,101.701415,
+intersection,Point,3.1450654,101.7042433,
+intersection,Point,3.1452699,101.7042713,
+intersection,Point,3.1453856,101.7040576,
+intersection,Point,3.1452295,101.7042412,
+intersection,Point,3.1450778,101.7042072,
+intersection,Point,3.1422306,101.696358,
+intersection,Point,3.1486128,101.6993225,
+intersection,Point,3.1452464,101.7045544,
+intersection,Point,3.1461676,101.6996972,
+intersection,Point,3.1426801,101.6999209,
+intersection,Point,3.142617,101.7001559,
+intersection,Point,3.146104,101.6997245,
+intersection,Point,3.1427002,101.6998361,
+intersection,Point,3.1428224,101.699732,
+intersection,Point,3.1428468,101.6999485,
+restaurant,Point,3.1419175,101.6971822,Voilà Meat Free Restaurant
+restaurant,Point,3.1483213,101.6975995,Nam Chew Coffee Shop
+restaurant,Point,3.1489294,101.6973675,Raj Bhavan
+restaurant,Point,3.1490958,101.6975362,Lakshmi Vilas Superior
+restaurant,Point,3.1426367,101.7043311,Vistana Corner
+restaurant,Point,3.1452663,101.6982159,Ahmed Nasi Kandar Penang
+restaurant,Point,3.1489679,101.6981704,Kafe Kleptokrat
+restaurant,Point,3.1430231,101.6985746,West Lake
+restaurant,Point,3.1456042,101.7031348,Jiu Pin
+restaurant,Point,3.1431274,101.7048622,Bol - Asian Reimagined
+restaurant,Point,3.1466393,101.7003397,Adyar Ananda Bhavan
+restaurant,Point,3.1459166,101.7018121,Hwa Viet Kitchen
+restaurant,Point,3.148772,101.6972123,Anjappar
+restaurant,Point,3.1457619,101.6964682,Restoran Loong Huang
+restaurant,Point,3.1494005,101.6979006,Betel Leaf
+restaurant,Point,3.143634,101.6985536,Mala Tang Jalan Sultan
+restaurant,Point,3.1438365,101.6966932,Restoran Kiew Yee Baru
+restaurant,Point,3.1452529,101.6980753,Ali-Sons Nasi Kandar
+restaurant,Point,3.1435269,101.6985493,Nam Heong
+restaurant,Point,3.1503825,101.7043474,Pampas
+restaurant,Point,3.1501594,101.6974903,Nasi Kandar KL Express
+restaurant,Point,3.1453009,101.6967286,Kedai Kopi Lai Foong
+restaurant,Point,3.1507637,101.704203,Pier 12 Seafood Tavern
+restaurant,Point,3.1505821,101.7042978,Manja Old Malaya
+restaurant,Point,3.1453353,101.6990643,Mawar Merah
+restaurant,Point,3.1443421,101.6975031,Restoran Kim Lian Kee
+restaurant,Point,3.148068,101.69786,Chayas
+restaurant,Point,3.1492366,101.6974366,Restoran Kader
+restaurant,Point,3.1452703,101.698266,Urban Operation
+restaurant,Point,3.1443477,101.6978606,Hon Kee Porridge
+restaurant,Point,3.1450869,101.6969606,Sin Kiew Yee Shin Kee Beef Noodles
+restaurant,Point,3.1472562,101.6967965,Soong Kee Beef Noodle Lao You Ji Porridge
+restaurant,Point,3.143189,101.6985691,Restoran Han Kee
+restaurant,Point,3.1430023,101.7003727,Restoran Pik Wah
+restaurant,Point,3.1418364,101.698026,Junk Cafe
+restaurant,Point,3.1485209,101.6969518,Basher Bistro
+restaurant,Point,3.1491897,101.6981131,Santa
+restaurant,Point,3.144946,101.6967095,Warong Old China
+restaurant,Point,3.1447602,101.6986851,Wu Li Tou Drunken Clam Noodle
+restaurant,Point,3.1434742,101.6985467,Crispy Pork Noodles Soup
+restaurant,Point,3.1432363,101.6987369,Mala Tang Jalan Sultan
+restaurant,Point,3.1417953,101.6977197,The Hungry Tapir
+restaurant,Point,3.1476764,101.7038884,Balquis
+restaurant,Point,3.150668,101.7042518,Luce
+restaurant,Point,3.1430781,101.6985707,Nasi Ayam Kam Kee
+restaurant,Point,3.1429582,101.6985778,Pau Goreng Lembu Hai Kee
+restaurant,Point,3.1433454,101.6985658,China  Town Seng Kee
+restaurant,Point,3.1439265,101.6985639,Neighbour Club
+restaurant,Point,3.1442195,101.6964684,Raw Kitchen Hall
+restaurant,Point,3.1482274,101.6976858,Happy Sambodi
+restaurant,Point,3.149872,101.6971959,Restoran Al Rizwan
+restaurant,Point,3.1445458,101.7042557,Kedai Mamak Husin
+restaurant,Point,3.1428928,101.6985779,Mee Tarik Jalan Sultan
+restaurant,Point,3.1450092,101.6986786,Yun Xiang Mee Tarik
+restaurant,Point,3.1425897,101.6981993,Chinatown Cendol
+restaurant,Point,3.1430165,101.6987413,Lala Lok Lok
+restaurant,Point,3.1465809,101.6976636,Restoran Charis
+restaurant,Point,3.1474763,101.6969353,Restoran Kawan Kawan
+restaurant,Point,3.1494365,101.6985398,Selly’s Corner
+restaurant,Point,3.1484611,101.6977152,Hong Ngek Restaurant
+restaurant,Point,3.1490146,101.6974506,Sri Visalatchis
+restaurant,Point,3.1434623,101.6968401,AoOo Melbourne CAFE
+restaurant,Point,3.1430564,101.6964513,Makamakan
+restaurant,Point,3.1491214,101.6973103,Karaikudi Chettinadu
+restaurant,Point,3.1494907,101.6977077,Pappadom
+restaurant,Point,3.1499211,101.697777,Junior Kupanna
+restaurant,Point,3.1432405,101.696661,Dodoo Kitchen
+restaurant,Point,3.146157,101.7007497,La Mian Mee Tarik
+restaurant,Point,3.1459272,101.7017711,Kopitiam LCL 99
+restaurant,Point,3.1489119,101.6981113,Timothy
+restaurant,Point,3.1490159,101.6985932,Laguna
+restaurant,Point,3.1465807,101.6970818,Sang Kee Restaurant
+restaurant,Point,3.1437778,101.6981836,Gerai Makanan Sai Kee
+restaurant,Point,3.144913,101.6984796,Shhhbuuuleee
+restaurant,Point,3.1496009,101.6978225,Chettinad Mess
+restaurant,Point,3.149822,101.6978828,
+restaurant,Point,3.1431856,101.6966421,Sri Ganesa
+restaurant,Point,3.1430666,101.6987828,Ní Kizoku
+restaurant,Point,3.1473451,101.6972772,Majran Baru Narsingdi Restaurant
+restaurant,Point,3.1506309,101.7042764,Namaste India 1947
+restaurant,Point,3.1456233,101.6984123,Al Baik
+restaurant,Point,3.1465506,101.7013785,Thaba Express
+restaurant,Point,3.1456362,101.7029727,Treasure Island
+restaurant,Point,3.1445988,101.6987064,Lai Fong Lala Noodles
+restaurant,Point,3.1488446,101.6977952,Team Udon
+restaurant,Point,3.1491338,101.6975732,Sangeetha
+restaurant,Point,3.1446568,101.7042753,The Cheesy Twist
+restaurant,Point,3.147223,101.6971865,Restoran Lohojong Bikrampur
+restaurant,Point,3.1472893,101.6971873,Restoran Jannati & Jinnati
+restaurant,Point,3.1467271,101.696651,New Bhansaghar Restaurant
+restaurant,Point,3.149149,101.6983334,Restoran Bandariya
+restaurant,Point,3.1485212,101.6977749,Restoran Chong Kwee Foong
+restaurant,Point,3.1491844,101.698819,Hot Bowl Cafe
+restaurant,Point,3.1487784,101.6984658,Hj. Mustaffa Ha
+restaurant,Point,3.1482656,101.6980754,Yong Leong Restaurant
+restaurant,Point,3.1486252,101.6986104,Xinjiang Hamimu
+restaurant,Point,3.146139,101.6966581,High Street Art Cafe
+restaurant,Point,3.1456803,101.6970116,VIP Kawan-kawan
+restaurant,Point,3.1462681,101.6991231,Nasi Kandar Al Safinah Maju
+restaurant,Point,3.1462188,101.6992068,Restoran Zayyar Beriani
+restaurant,Point,3.1461857,101.6975216,AR One International
+restaurant,Point,3.1468941,101.6973072,Restoran Charis
+restaurant,Point,3.1468645,101.6973383,Restoran VIP Kawan-Kawan
+restaurant,Point,3.1469198,101.6975103,Restoran Dhaka Biryani
+restaurant,Point,3.1470235,101.697384,Restoran Fatema
+restaurant,Point,3.1461372,101.6970956,Cumilla Restaurant & Biryani House
+restaurant,Point,3.1456076,101.6975762,Oochid Bistro
+restaurant,Point,3.1460135,101.6984682,Golden Rose
+restaurant,Point,3.1462419,101.6981602,AR One International
+restaurant,Point,3.1427112,101.6984181,Jue Kitchen - Pasta
+restaurant,Point,3.1428053,101.6963845,Monograph Dining
+restaurant,Point,3.1443288,101.7042255,Idris Mee Tarik
+restaurant,Point,3.1437221,101.6967034,Green Veggie
+restaurant,Point,3.145296,101.6993837,Bites
+restaurant,Point,3.1439136,101.6969166,Big Mouth Bak Kut Teh
+restaurant,Point,3.1439211,101.6971452,Restoran New Sek Yuen
+restaurant,Point,3.1439173,101.6969514,Sister Chicken Rice
+restaurant,Point,3.1449909,101.6983391,Raijin Men
+restaurant,Point,3.1449978,101.6981551,Le Petit Hamburg
+restaurant,Point,3.1442291,101.6977399,668 Restaurant
+restaurant,Point,3.1445112,101.6982984,Chan Thong Kee
+restaurant,Point,3.1434384,101.7047768,Angtara
+restaurant,Point,3.143147,101.6978829,Waaron Kuus
+restaurant,Point,3.1436143,101.6978206,Butter Kaya
+restaurant,Point,3.1437821,101.6977884,Restoran Farhaman
+restaurant,Point,3.1442374,101.698562,No 27
+restaurant,Point,3.1443126,101.6987015,Restoran H&Y Jalan Sultan
+restaurant,Point,3.1431222,101.6987376,Old Peking Grilled Fish
+restaurant,Point,3.146411,101.7002324,Yue Cha Dao
+restaurant,Point,3.1426529,101.6972125,Fluffed
+restaurant,Point,3.1425767,101.6980783,Kim Yong Gee
+restaurant,Point,3.145905,101.7018564,The Ngon Salad Rolls
+restaurant,Point,3.1458251,101.7021502,Lanka Taste
+restaurant,Point,3.146492,101.7016139,Pizzeria Dihyang
+restaurant,Point,3.1418075,101.6978508,Esca KL
+restaurant,Point,3.1467289,101.7008215,Ruby Cafe
+restaurant,Point,3.1426864,101.699091,Mawar Merah 118-2
+restaurant,Point,3.1419108,101.6990953,Malaya Nyonya House
+restaurant,Point,3.1484196,101.7030035,Pampas Bukit Ceylon
+cafe,Point,3.1427638,101.6967977,Birdnest Collective
+cafe,Point,3.1489986,101.6991275,Museum Cafe
+cafe,Point,3.141975,101.6972237,Moontree House
+cafe,Point,3.1487879,101.6979943,Lokl Coffee Co
+cafe,Point,3.1428954,101.6964298,Le Shady Trinity
+cafe,Point,3.1428073,101.6965989,Rasta Cafe & Bar
+cafe,Point,3.1430594,101.6966318,etc.
+cafe,Point,3.1438163,101.698569,Limkee Cafe
+cafe,Point,3.1429152,101.6987455,Leaf & Co
+cafe,Point,3.1428583,101.6985774,Vintage 1988
+cafe,Point,3.1437953,101.6987392,Mixue
+cafe,Point,3.1435359,101.7048283,Bröom At Bukit Bintang
+cafe,Point,3.1492319,101.6981482,Lilibet Cafe
+cafe,Point,3.1492705,101.6981838,Sin Hoy How
+cafe,Point,3.1493576,101.6982538,Jokopi
+cafe,Point,3.1429692,101.6987448,Mingle Cafe
+cafe,Point,3.1470564,101.6995006,Starbucks
+cafe,Point,3.1429806,101.6985783,Coconut Hub
+cafe,Point,3.146557,101.7041664,Private Corner
+cafe,Point,3.1470874,101.6964416,Light Capture
+cafe,Point,3.1469975,101.6960343,Tealive
+cafe,Point,3.1490357,101.6979719,Jamboo
+cafe,Point,3.1502496,101.698034,"Nosh, Tipple & Brew"
+cafe,Point,3.1485676,101.6970139,ZUS Coffee
+cafe,Point,3.148418,101.6971635,Tealive
+cafe,Point,3.1428009,101.6964143,Niko Neko Matcha 2.0 (Chinatown)
+cafe,Point,3.1436231,101.6966836,Flaon
+cafe,Point,3.1449142,101.6965181,Dayang Ros Cafe & Flower Boutique
+cafe,Point,3.1499215,101.6965691,Gong Cha
+cafe,Point,3.1485075,101.6974267,Tea Thambi
+cafe,Point,3.1498818,101.6968325,Ocam Artisan
+cafe,Point,3.1431636,101.6964682,Din Sun Kopitiam
+cafe,Point,3.1483315,101.7031667,Toast Box
+cafe,Point,3.1434479,101.6985506,Monster A Garden Cafe
+cafe,Point,3.1424558,101.6982093,MyBolehBoleh
+cafe,Point,3.1485924,101.6978284,8055 Coffee: H S Lee
+cafe,Point,3.1419831,101.6971865,Sunbather Coffee
+cafe,Point,3.1451387,101.6973655,Bingxue
+cafe,Point,3.1440589,101.6961638,Wong Mee Coffee Stall
+cafe,Point,3.1436365,101.6969443,Pucks Coffee
+cafe,Point,3.1479707,101.6976151,Box KL
+cafe,Point,3.1477174,101.6978236,Kopi Saigon
+cafe,Point,3.1434496,101.698736,Yew Yew Coffee
+cafe,Point,3.1424536,101.6972895,Su Xiang Ji
+cafe,Point,3.1426784,101.6971151,Chagee
+cafe,Point,3.1481054,101.6960021,HWC Coffee
+cafe,Point,3.1434843,101.7047948,Miyakori Coffee
+cafe,Point,3.1478253,101.6970122,Plan B Roasters
+cafe,Point,3.1459986,101.7014778,Transit Cafe
+cafe,Point,3.1482572,101.6976534,Mountbatten
+cafe,Point,3.1449221,101.704465,Jamaica Blue
+cafe,Point,3.148187,101.6977308,Piccadilly Cafe
+cafe,Point,3.1487498,101.6987019,Redoor Coffee
+cafe,Point,3.1456627,101.6966973,Ola
+cafe,Point,3.1446966,101.6962973,Yorimichi Cafe
+cafe,Point,3.1423286,101.6978145,Zeteo
+cafe,Point,3.1431174,101.6966502,Luna Kitchen
+cafe,Point,3.1448627,101.6984826,Stellar Coffee
+cafe,Point,3.1435852,101.7048578,Breakfast Spot
+cafe,Point,3.1429483,101.6979014,V8 Kitchens EXP
+cafe,Point,3.1432095,101.6976853,Haypii Kopii
+cafe,Point,3.1427265,101.7024654,Bluebird
+cafe,Point,3.1491204,101.7004778,Dosz
+cafe,Point,3.1449274,101.6984076,Summation
+cafe,Point,3.1482707,101.7044768,Brewing Soon
+cafe,Polygon,3.148966079092433,101.69784786222363,LAVELA KL
+retail,Point,3.1465113,101.6983657,Mydin
+retail,Point,3.148884,101.6978418,Sin Teong Hing
+retail,Point,3.1462398,101.7004623,7-Eleven
+retail,Point,3.1507382,101.6996367,School Canteen
+retail,Point,3.1427366,101.6966018,7-Eleven
+retail,Point,3.1462075,101.7005501,99 Speedmart
+retail,Point,3.1461424,101.7008128,KK Super Mart
+retail,Point,3.144542,101.6967017,Pusat Buku Manjusri
+retail,Point,3.1424433,101.6972222,Purple Cane Tea Art Center
+retail,Point,3.1446349,101.6965106,TaeTea Garden
+retail,Point,3.1452891,101.6985038,Watsons
+retail,Point,3.1427109,101.6977091,KK Super Mart
+retail,Point,3.1448758,101.6986834,Cheong Chee Company
+retail,Point,3.1458014,101.6966881,Ohneul Harini
+retail,Point,3.1460745,101.6969901,Smart Sweet Dreams
+retail,Point,3.1435776,101.6976129,Hair Biz
+retail,Point,3.14618,101.700653,
+retail,Point,3.1442734,101.6987081,Six B Bottlez Houz
+retail,Point,3.1498574,101.6978398,KKT
+retail,Point,3.1475632,101.6960971,Dhaulagiri Fancy Shop
+retail,Point,3.1444706,101.6965122,Happy Meal
+retail,Point,3.1419797,101.69721,Gerson Batik
+retail,Point,3.146259,101.6964735,Thapa Great Fashion Centre
+retail,Point,3.1476804,101.6978608,Momena General
+retail,Point,3.1494303,101.6982764,Little Town Barber Shop
+retail,Point,3.1467396,101.6967419,Bashar South Arrow
+retail,Point,3.1444342,101.698707,KK Super Mart
+retail,Point,3.1430669,101.6987415,KK Super Mart
+retail,Point,3.1449699,101.6984821,Bilabila Mart
+retail,Point,3.1500262,101.7023524,Eco Park Entry
+retail,Point,3.1442052,101.6987043,Fung Wong Biscuit
+retail,Point,3.1447153,101.6967055,Chai Huat Hin Trading
+retail,Point,3.1427178,101.6967462,Foto Iswara
+retail,Point,3.1450197,101.696105,Fog Factory
+retail,Point,3.1478604,101.6970308,MSU Travels
+retail,Point,3.1493133,101.6982184,Indra Suriah Trading
+retail,Point,3.1492369,101.698437,House of Tea Connoisseurs
+retail,Point,3.1455411,101.6975347,7-Eleven
+retail,Point,3.1450014,101.6960727,
+retail,Point,3.1428597,101.6966071,Crystal Party Shop
+retail,Point,3.1457662,101.6961238,I Images Photo Shop
+retail,Point,3.1451064,101.6975973,Friend’s Tattoo Studio
+retail,Point,3.1434068,101.6987376,KL Commercial Book
+retail,Point,3.1475133,101.6969659,Sports Toto
+retail,Point,3.1444196,101.7042331,7-Eleven
+retail,Point,3.1424279,101.6974171,Nu Lycie
+retail,Point,3.1431816,101.6987366,Born Pretty Enterprise
+retail,Point,3.1435694,101.6985542,Sinn Optical
+retail,Point,3.1439717,101.6985617,Kong Woo Fong
+retail,Point,3.1440224,101.6985626,Muar Yuen Chen Siang
+retail,Point,3.1452781,101.6983583,KK Super Mart
+retail,Point,3.1441888,101.7042528,Mail Boxes Etc.
+retail,Point,3.1490136,101.6966154,KK Super Mart
+retail,Point,3.1491187,101.696525,myNEWS.com
+retail,Point,3.1425965,101.6982588,Sports Toto
+retail,Point,3.1425872,101.698135,Da Ma Cai
+retail,Point,3.1440382,101.6975752,Family Bundle
+retail,Point,3.1479848,101.6964808,NZ Trip
+retail,Point,3.1460481,101.6972612,Danaryi
+retail,Point,3.1454306,101.697207,Edibee
+retail,Point,3.1454876,101.6971819,Tai Kwong Hardware
+retail,Point,3.1466906,101.6966231,F2S Grocery
+retail,Point,3.1487383,101.6971918,Maju Al-Bismi Store
+retail,Point,3.1500777,101.6975935,Brainfreeze Vape Shop
+retail,Point,3.1441917,101.7042062,Just Fruits Neighborhood Market
+retail,Point,3.1460767,101.6973128,Digi Store
+retail,Point,3.1424567,101.698269,KB Kader Store
+retail,Point,3.1424538,101.6982405,Hair & Tattoo Studio
+retail,Point,3.1424322,101.6982623,Pak Tai Photo Studio
+retail,Point,3.1494846,101.6979377,Bhavani Jewellers
+retail,Point,3.1468027,101.697979,Sylvarina Holidays
+retail,Point,3.1488716,101.697305,Ladies Park
+retail,Point,3.1486932,101.6967747,Watsons
+retail,Point,3.1485416,101.6969816,QW Photocopy Centre
+retail,Point,3.1462158,101.697249,Pasar Raya Thidar Aung
+retail,Point,3.1507746,101.6979366,Friends Supermarket
+retail,Point,3.1505684,101.6962917,Samy Enterprise
+retail,Point,3.1504801,101.696282,Gadget World
+retail,Point,3.1506062,101.6962559,Muaz Emporium
+retail,Point,3.1507566,101.6962237,Maimoma
+retail,Point,3.1426531,101.6971606,IDecor Home
+retail,Point,3.1459396,101.6970905,Kedai Emas Kwong Cheong Loong
+retail,Point,3.1458145,101.6971655,Fah Num
+retail,Point,3.1424381,101.6975462,You Boon Hock Trading Sdn Bhd
+retail,Point,3.1422859,101.6979945,Perkesa Florist
+retail,Point,3.1448837,101.6967032,Floralife @ Central
+retail,Point,3.1448229,101.6965434,Lee Wah Florist
+retail,Point,3.1449142,101.6965181,Dayang Ros Cafe & Flower Boutique
+retail,Point,3.1452759,101.6983146,Pajaking
+retail,Point,3.1448135,101.6986837,Maple
+retail,Point,3.1450275,101.6967071,S'ban Siew Pow
+retail,Point,3.1499101,101.696608,myNEWS.com
+retail,Point,3.1467047,101.6977923,Kwong Teow Sang
+retail,Point,3.1470659,101.6973199,Malik Streams Corporation
+retail,Point,3.1467778,101.6977079,BM & Sons International (M)
+retail,Point,3.1463397,101.6980115,Ria
+retail,Point,3.1470682,101.6969771,World Discovery Travel
+retail,Point,3.1477561,101.6971627,Poran Foods
+retail,Point,3.147436,101.6969032,Optik Ink
+retail,Point,3.1469246,101.697242,
+retail,Point,3.1444707,101.6963226,Weng Hoa Flower Boutique
+retail,Point,3.1472819,101.6966112,Nahiam Travel & Tours
+retail,Point,3.148984,101.697913,Ah Meng Fruits Shop
+retail,Point,3.1482908,101.6976266,Super Photo Centre
+retail,Point,3.147722,101.696906,Syarikat Perniagaan Chan Chun
+retail,Point,3.1486719,101.6976327,Pasar Raya Roslah Danial
+retail,Point,3.147759,101.6969439,JTG Enterprise
+retail,Point,3.1431042,101.6964534,Pemborong Peralatan Dapur Komersial
+retail,Point,3.1428565,101.6964262,Mob Party Lab 179
+retail,Point,3.1486238,101.6978596,Riwayat
+retail,Point,3.1475544,101.6970053,Junk Book Store
+retail,Point,3.1445186,101.7019976,myNEWS.com
+retail,Point,3.1494069,101.6985814,
+retail,Point,3.1478826,101.6972665,Kutub Trading
+retail,Point,3.1480457,101.6973686,Kuthoos Wholesale
+retail,Point,3.1440558,101.6964969,New Flower Market
+retail,Point,3.1429491,101.6964343,Wing Loong
+retail,Point,3.1445916,101.6965107,Donho
+retail,Point,3.146586,101.6964476,Wing Wah Watch Dealers
+retail,Point,3.1478934,101.6970548,Winsin Stationery
+retail,Point,3.1484525,101.6971379,Kee Ngu Yen
+retail,Point,3.1429984,101.6964481,Gemyx
+retail,Point,3.1496381,101.6980828,Sri Ganesh Jewellery
+retail,Point,3.1490834,101.6972733,Jayanthi Store
+retail,Point,3.1491571,101.6973483,Sri Kumaran’s
+retail,Point,3.149199,101.6973914,Melodi Trading
+retail,Point,3.1448254,101.6967046,Perniagaan Siew Kum
+retail,Point,3.1457797,101.6969778,Bhuiyen
+retail,Point,3.1441296,101.6975277,Panda Eyes
+retail,Point,3.1428669,101.6979019,Qpocket
+retail,Point,3.1427665,101.6977304,Ban Wah
+retail,Point,3.1455339,101.6971448,Carpisa
+retail,Point,3.1420808,101.6978518,Pajak Gadai Heng Hua
+retail,Point,3.1455973,101.6970905,People Textile
+retail,Point,3.1427301,101.6979227,Hoong Hing
+retail,Point,3.1427335,101.6987934,Kwong Fook Wing
+retail,Point,3.1469343,101.6964353,
+retail,Point,3.149188,101.6983773,Koh Chuan Huat Tea
+retail,Point,3.1434908,101.6966844,Fei Wong Enterprise
+retail,Point,3.1477127,101.6971277,Thong Hock Toys
+retail,Point,3.1475941,101.6970298,Ban Seng Hup
+retail,Point,3.1459531,101.7016742,SK Universal Transtours
+retail,Point,3.1466728,101.6969153,Pei Yoke's Cake
+retail,Point,3.1449184,101.6983113,BookXcess
+retail,Point,3.1446351,101.696292,Mun Kee
+retail,Point,3.1445817,101.6960825,Malaysia Native Products & Dry Fruits
+retail,Point,3.1446824,101.6965098,Dayang Ros Flower Boutique
+retail,Point,3.1444679,101.696471,Flower Movement
+retail,Point,3.1450994,101.6971518,Melody Florist
+retail,Point,3.1450808,101.6973947,Extreme Ink
+retail,Point,3.1450366,101.6974032,Centinel Marketing
+retail,Point,3.1470427,101.6960296,Chitwan Trading
+retail,Point,3.1490564,101.6974962,Abdul Razak Jewellers
+retail,Point,3.1495842,101.6978095,Kedai Emas Prasad
+retail,Point,3.149659,101.6978904,P. Risha Enterprise
+retail,Point,3.1497658,101.6979322,Mansion B Wine Boutique
+retail,Point,3.1481221,101.6974376,Agrobazaar Rakyat
+retail,Point,3.1478805,101.6977085,AG
+retail,Point,3.1434413,101.7047607,Rhubarb & Roses Bar & Florist Malaysia
+retail,Point,3.1490571,101.6982554,Zobha
+retail,Point,3.1488534,101.6980641,Binge
+retail,Point,3.1473117,101.6972467,BM Sons Group
+retail,Point,3.1472741,101.6972132,
+retail,Point,3.1424498,101.6973455,Foodmarket
+retail,Point,3.142411,101.6978088,Malaysia Titbits & Dry Fruits
+retail,Point,3.1474648,101.6961019,Dhaulagiri Fancy Shop
+retail,Point,3.146045,101.7030888,Redang Aquatic Adventures
+retail,Point,3.1469114,101.6964333,
+retail,Point,3.1473475,101.6969879,Kedai Timbang Vin Lee
+retail,Point,3.1476772,101.6970971,
+retail,Point,3.1469293,101.6963018,NZ World Travels
+retail,Point,3.1473806,101.6969572,Pasar Mini Aisyah Enterprise
+retail,Point,3.1469264,101.6963522,
+retail,Point,3.1476325,101.6970625,Pasar Raya SNT
+retail,Point,3.1469142,101.6963963,Deep Jyoti
+retail,Point,3.1471824,101.6965007,Nathan Travel & Tours
+retail,Point,3.146651,101.7005941,Ganesh Corner
+retail,Point,3.1463998,101.7005057,Image
+retail,Point,3.1463624,101.7004942,Aliya
+retail,Point,3.1460648,101.7011607,Heng Loong
+retail,Point,3.1495207,101.6979769,B.P Goldsmith
+retail,Point,3.1495877,101.6980441,Sports Toto
+retail,Point,3.1494432,101.6978893,Mr. Vege Freshmart
+retail,Point,3.1494133,101.6978621,Nalli
+retail,Point,3.1494566,101.6979046,
+retail,Point,3.1492928,101.6977522,Shirdi Sai Baba Society Of Malaysia
+retail,Point,3.1496071,101.6980581,S.M.S. Jewellery
+retail,Point,3.1447639,101.7042895,Bilabila Mart
+retail,Point,3.1431394,101.6985642,DurianBB
+retail,Point,3.1479133,101.6976788,Celcom
+retail,Point,3.1469275,101.6972254,Avir Enterprise
+retail,Point,3.1484654,101.6974642,Ma Ri
+retail,Point,3.1486914,101.6979139,
+retail,Point,3.1485591,101.6978058,Soon Leong Services
+retail,Point,3.1486564,101.6978875,
+retail,Point,3.1484918,101.6977445,Petrol Gasul
+retail,Point,3.1489431,101.6985855,
+retail,Point,3.1484299,101.6982189,Motor Seng
+retail,Point,3.1488518,101.6985292,RDS Management Travel And Tours
+retail,Point,3.1465533,101.6964552,Ehsan Travels
+retail,Point,3.1463502,101.6964572,PSG Enterprise
+retail,Point,3.1458575,101.6969039,
+retail,Point,3.1458563,101.6968195,
+retail,Point,3.1457133,101.6966919,Across Travel
+retail,Point,3.1465711,101.6966771,Kedai Emas Sween On & Co
+retail,Point,3.1466012,101.6966612,
+retail,Point,3.1476557,101.6979109,ARF Travel & Tours
+retail,Point,3.1476309,101.6977567,Lin Ho
+retail,Point,3.146308,101.698055,Woh Fatt Music House
+retail,Point,3.1462244,101.6975721,Da Ma Cai
+retail,Point,3.1462951,101.6977811,Sahul Sha
+retail,Point,3.1463309,101.6978106,
+retail,Point,3.146021,101.6972109,Phoenix Mini Mart
+retail,Point,3.1468296,101.6973787,Malik Streams Corporation
+retail,Point,3.1466608,101.6975786,
+retail,Point,3.1467319,101.6974965,PMH Worldwide
+retail,Point,3.1467833,101.6974387,Eaindra Mart
+retail,Point,3.1466023,101.6976134,Sea Millenium Trade
+retail,Point,3.1468408,101.6976074,B-Smart
+retail,Point,3.1469605,101.6974666,Malik Streams Corporation
+retail,Point,3.1466903,101.6975363,Malik Streams Corporation
+retail,Point,3.146817,101.6976598,Mani Mart
+retail,Point,3.1468621,101.6975851,Eaindra
+retail,Point,3.1467418,101.6977537,Usaha Bekal
+retail,Point,3.146888,101.697547,BM & Sons Group
+retail,Point,3.146987,101.6974265,BM & Sons Group
+retail,Point,3.1464739,101.6976485,Bonodon Music
+retail,Point,3.1468732,101.6970775,
+retail,Point,3.1468438,101.6970104,Happy
+retail,Point,3.1468627,101.6970509,Happy Trip
+retail,Point,3.1468208,101.696976,
+retail,Point,3.1462015,101.6968868,
+retail,Point,3.1465121,101.6967003,Ever Harvest Capital
+retail,Point,3.1462511,101.6973035,Top Store Enterprise
+retail,Point,3.1462712,101.6973575,Danaryi
+retail,Point,3.1461582,101.6971407,FK Multiworld
+retail,Point,3.1463296,101.6974381,
+retail,Point,3.146287,101.6968309,Pajak Gadai Heng Seng
+retail,Point,3.1463529,101.6974736,TN Fly
+retail,Point,3.1461198,101.6969464,Cola Shop
+retail,Point,3.1464012,101.6967582,
+retail,Point,3.1464575,101.6967242,Smart Trading
+retail,Point,3.1462484,101.6968527,BML Travel & Tours
+retail,Point,3.1463042,101.6974012,Faruk International
+retail,Point,3.1463365,101.6967968,Kong Swee On Jewels
+retail,Point,3.1461451,101.6974486,ISetan Textile
+retail,Point,3.1461705,101.6977898,
+retail,Point,3.1460116,101.6971844,
+retail,Point,3.1462124,101.6977268,
+retail,Point,3.1462502,101.6976769,
+retail,Point,3.1455496,101.6974804,Hiro
+retail,Point,3.146287,101.6980964,Magnum
+retail,Point,3.1461177,101.6983476,Hari Hari
+retail,Point,3.1462695,101.6981192,Sports Toto
+retail,Point,3.1461845,101.6982473,
+retail,Point,3.146156,101.6982932,Zafril
+retail,Point,3.1460643,101.6984133,Al Nor
+retail,Point,3.1462841,101.6985585,
+retail,Point,3.1462467,101.6986217,
+retail,Point,3.1467769,101.6982285,J.S. Memory Travel & Tours
+retail,Point,3.1464254,101.6983473,
+retail,Point,3.1463698,101.6984264,
+retail,Point,3.1465287,101.6981843,Mydin Mall
+retail,Point,3.1462664,101.6985893,
+retail,Point,3.1464014,101.6983739,
+retail,Point,3.1460369,101.6990127,
+retail,Point,3.1452896,101.6984566,Girl’s Girl
+retail,Point,3.1451329,101.69722,Ukana
+retail,Point,3.1445096,101.6965486,Weng Hoa Flower Boutique
+retail,Point,3.1450496,101.6967879,Stylo Hair Salon
+retail,Point,3.1445928,101.6967052,Wish Flora Garden
+retail,Point,3.1446515,101.6967002,Crystal King
+retail,Point,3.1444885,101.6967113,Localista
+retail,Point,3.1489313,101.6991941,TMpoint
+retail,Point,3.1420002,101.6978575,Daisheng
+retail,Point,3.1421696,101.6978076,Nucre Patisseries
+retail,Point,3.1419162,101.6978692,Visony
+retail,Point,3.1418617,101.6978731,Syarikat Wah Cheong
+retail,Point,3.1422899,101.6978243,Costume Jewellery Shee
+retail,Point,3.1422365,101.6978299,Shiok
+retail,Point,3.1445786,101.6974822,Dexin Button Shop
+retail,Point,3.1446523,101.6974599,
+retail,Point,3.1447288,101.6974604,KL Souvenirs
+retail,Point,3.1445076,101.697493,Edibee
+retail,Point,3.1429935,101.6966216,Toong Bee Textiles
+retail,Point,3.1452544,101.6981208,Sports Toto
+retail,Point,3.1449229,101.697436,
+retail,Point,3.1452502,101.6981617,Redone
+retail,Point,3.1447787,101.6976887,Panda Eyes
+retail,Point,3.1448746,101.6974514,Kwong Nam Hing
+retail,Point,3.1449799,101.6974189,Hiro Comic World
+retail,Point,3.1448203,101.6974046,Mew Market
+retail,Point,3.1451648,101.697586,Ukana
+retail,Point,3.1436705,101.6966962,Pusat Optik NK
+retail,Point,3.1449407,101.6976367,Hiro One Way Ticket
+retail,Point,3.1439393,101.6967168,Eto
+retail,Point,3.1438604,101.6968575,Sam Thye
+retail,Point,3.1450539,101.6976099,L&W Enterprise
+retail,Point,3.1446655,101.6977027,Hari Hari
+retail,Point,3.1447822,101.7047829,Mano Plus
+retail,Point,3.1442377,101.6975782,Keen Hing Enterprise
+retail,Point,3.1442812,101.6977383,Ink Lite Tattoo Studio
+retail,Point,3.1426671,101.6979349,Alkimiya Batik
+retail,Point,3.1431675,101.7048939,Anaabu
+retail,Point,3.1430791,101.704832,the JACQUE - Bridal Shoes | Custom Made Shoes | Designer Shoes
+retail,Point,3.1429655,101.7044739,Laundry BB
+retail,Point,3.1430037,101.7044924,Ros Pasar Mini Elma
+retail,Point,3.1426874,101.7043609,Superimas
+retail,Point,3.1430465,101.6976957,Hari Hari
+retail,Point,3.1429354,101.6977149,T Spa
+retail,Point,3.1431403,101.6976662,Tattoo Studio
+retail,Point,3.1438376,101.6977879,Family Bundle
+retail,Point,3.1427814,101.6979082,Himalayan Inspiration
+retail,Point,3.1429886,101.6977013,Ban Foong
+retail,Point,3.1438405,101.6975888,Alfredo DY Cocoa
+retail,Point,3.1441208,101.6977531,Ink Tattoo Studio
+retail,Point,3.144177,101.6977525,
+retail,Point,3.1437433,101.6977941,
+retail,Point,3.1439793,101.6977714,Edibee
+retail,Point,3.1437146,101.6978037,
+retail,Point,3.1434834,101.697836,it Luggage
+retail,Point,3.1438968,101.6977804,
+retail,Point,3.1437107,101.6975926,Greenland Records
+retail,Point,3.1432784,101.6978512,
+retail,Point,3.1434646,101.6976237,Dorje Shugden
+retail,Point,3.1436033,101.697613,101
+retail,Point,3.1433941,101.6976376,
+retail,Point,3.1433903,101.6978384,Diamond Ink
+retail,Point,3.1442745,101.698564,Tyra & Co Accessories
+retail,Point,3.14436,101.6985568,Bamboo Tea
+retail,Point,3.1447036,101.6986912,
+retail,Point,3.1446528,101.6986974,Leong Yik Hing
+retail,Point,3.1443516,101.6986861,Алкашка
+retail,Point,3.1444906,101.6986756,Becon
+retail,Point,3.1425678,101.6980163,Newkle Keylock
+retail,Point,3.1433024,101.6987372,Beutea
+retail,Point,3.1435866,101.6987406,Hot Market
+retail,Point,3.143596,101.6988049,Hi Tea Malaysia
+retail,Point,3.1433455,101.6987374,Syarikat Kau Lee
+retail,Point,3.1461681,101.7006923,Laundry Self Service
+retail,Point,3.1437911,101.699203,Seong Ying Chai
+retail,Point,3.1445161,101.6999776,Goodwill Shoppe
+retail,Point,3.1424432,101.6980718,Beads Jewellery Trading
+retail,Point,3.142594,101.6975981,Something Bakery
+retail,Point,3.1425938,101.6976448,Cookiecrumbs
+retail,Point,3.1425933,101.6975795,Momoyo
+retail,Point,3.1425921,101.6975524,Wing Heong
+retail,Point,3.1425956,101.697612,Kwan Kee Store
+retail,Point,3.1417971,101.6971741,Culture Street Arts
+retail,Point,3.1420228,101.6971978,Super Beauty
+retail,Point,3.142078,101.697191,Hello Planet & Sasha
+retail,Point,3.1458862,101.7019356,Sweet Transport & Tours
+retail,Point,3.1422442,101.6979831,Resing Party Shop
+retail,Point,3.1420413,101.6980064,Kiddie Love
+retail,Point,3.1421285,101.6979982,Paradise City
+retail,Point,3.1421842,101.6979946,Shiok
+retail,Point,3.1418927,101.6980239,Sky City Beauty World
+retail,Point,3.1424428,101.6981268,
+retail,Point,3.1423534,101.6979829,Lazhou Girl
+retail,Point,3.1444693,101.7042371,MBE Mail boxes etc
+retail,Point,3.1427404,101.6988798,Yu Yan Tea
+retail,Point,3.1483367,101.7046791,Bilabila Mart
+retail,Point,3.1483276,101.7031024,Bila Bila Mart
+retail,Polygon,3.145779380297405,101.69799411384194,Kompleks Kota Raya
+retail,Polygon,3.1447608931964077,101.70451505229624,GMBB
+retail,Polygon,3.1468687999999996,101.70058815,Gerai Bunga Jalan Pudu Lama
+pharmacy,Point,3.1452506,101.6986714,Guardian
+pharmacy,Point,3.1489042,101.6970696,Guardian
+pharmacy,Point,3.1476282,101.6965192,M.S. Ally Pharma
+pharmacy,Point,3.1451945,101.6986708,Big Pharmacy
+pharmacy,Point,3.1456807,101.7027951,Jolly Pharmacy
+parking,Point,3.1481295,101.7008949,
+parking,Point,3.1498134,101.7048772,
+parking,Polygon,3.147278886829203,101.70129733060547,Menara Maybank Car Park
+parking,Polygon,3.148316518387165,101.69689383187851,
+parking,Polygon,3.1462999744440507,101.70206581565537,
+parking,Polygon,3.142443294105341,101.69861734464422,
+parking,Polygon,3.142628966666667,101.69956309999999,
+parking,Polygon,3.1482461800608728,101.69724211887247,
+parking,Polygon,3.1432184939039516,101.69713697177502,
+parking,Polygon,3.141595545072824,101.69902537421066,
+parking,Polygon,3.1466037763224013,101.7026656203273,
+parking,Polygon,3.142785599231686,101.69730387578957,
+parking,Polygon,3.148662219210508,101.70268336841949,
+parking,Polygon,3.1456733131758194,101.70331211046663,
+parking,Polygon,3.1447892,101.69713250000001,Hotel Malaya Tempat Letak Kereta
+parking,Polygon,3.145590280952441,101.7041623547923,
+parking,Polygon,3.1482153234873427,101.70039016700957,
+parking,Polygon,3.146332518976669,101.703518905345,
+parking,Polygon,3.1502516121158664,101.69894019724465,
+parking,Polygon,3.1437222587555342,101.69714897930788,
+parking,Polygon,3.1461454002785834,101.70443244854206,
+parking,Polygon,3.1496381682810566,101.6984904605345,
+parking,Polygon,3.1481273720023557,101.69897823845479,
+parking,Polygon,3.1422902312891607,101.69950040658561,
+parking,Polygon,3.1501997504123667,101.69692175739408,
+parking,Polygon,3.1463342803645675,101.70026872538308,
+parking,Polygon,3.1500499808009055,101.69927700597142,
+parking,Polygon,3.143491612826783,101.7015434070309,
+parking,Polygon,3.142676397513651,101.70197252210173,
+parking,Polygon,3.1418945517702332,101.70341632839039,
+parking,Polygon,3.1428929595902773,101.70276850585081,
+parking,Polygon,3.1441506900508904,101.70094231561194,
+parking,Polygon,3.14350015,101.69913175,
+parking,Polygon,3.142735892782426,101.69842796516402,
+parking,Polygon,3.1485508867499523,101.70067272233692,
+parking,Polygon,3.14295525,101.69957025,
+parking,Polygon,3.143301820167381,101.69930827559207,
+parking,Polygon,3.142984386884603,101.69923509214404,
+parking,Polygon,3.143294548173927,101.69947016410119,
+parking,Polygon,3.1435358221203833,101.69949761893626,
+parking,Polygon,3.142141627072751,101.69904858672852,
+parking,Polygon,3.1419701566645455,101.69871421409017,
+parking,Polygon,3.1452711329002194,101.70527480594679,
+parking,Polygon,3.1459819441008423,101.70438061743548,
+building,Polygon,3.148740413304753,101.7034890296923,
+building,MultiPolygon,3.1501452007380437,101.698524188319,
+building,Polygon,3.1418395193469335,101.7044658154023,
+building,Polygon,3.1440644198561087,101.69693709301949,
+building,Polygon,3.14561298758575,101.70091317292129,Pudu Sentral
+building,Polygon,3.1490165573757714,101.69925666266619,Muzium Telekom
+building,Polygon,3.145779380297405,101.69799411384194,Kompleks Kota Raya
+building,Polygon,3.145667406692618,101.69751563124916,Wisma Fui Chiu
+building,Polygon,3.144222441007259,101.70212394660291,AG8 SP8 Plaza Rakyat
+building,Polygon,3.1459659454527844,101.69840566335286,
+building,Polygon,3.1464901859485814,101.69852687562336,Sinar Kota
+building,Polygon,3.1459145834930173,101.69711264973941,
+building,Polygon,3.1459383499999998,101.69726424999999,
+building,Polygon,3.14427405,101.69886205000002,Wisma Persatuan Emas
+building,Polygon,3.1451957920949245,101.69841039948973,
+building,Polygon,3.1449156503127456,101.69825032563304,REXKL
+building,Polygon,3.1445995108207923,101.69817389625011,
+building,Polygon,3.145127118787941,101.69729053195384,Wisma Wai Kuan
+building,Polygon,3.1447751405929907,101.69734085197595,
+building,Polygon,3.144502309622039,101.69741900645518,
+building,Polygon,3.144531898737158,101.69685662520378,
+building,Polygon,3.1448717598206923,101.6964347914372,
+building,Polygon,3.1446010288384563,101.69608470590806,Wisma 2000
+building,Polygon,3.1453302366588107,101.69599844995781,
+building,Polygon,3.145642043453446,101.69638853242049,Sin Sze Si Ya Temple
+building,Polygon,3.1452837608364868,101.69639535658958,Wisma Megah
+building,Polygon,3.145830283471745,101.69684386533949,
+building,Polygon,3.1466819492842366,101.69611763979383,
+building,Polygon,3.1445909999999992,101.7049757,Wisma Magnum
+building,Polygon,3.1437107534543878,101.7035889713856,Gereja St Antony
+building,Polygon,3.1459197915257358,101.7033831540984,
+building,Polygon,3.145760711241323,101.70292884105272,
+building,Polygon,3.1460591455515527,101.70271105042056,
+building,Polygon,3.1460403510112274,101.7017745588384,Bangunan Kwang Tung
+building,Polygon,3.1428813001898543,101.70388976113564,
+building,Polygon,3.143488105792472,101.70469141022595,
+building,Polygon,3.1424708596535686,101.70494561603023,
+building,Polygon,3.14292905,101.70487845,
+building,Polygon,3.143206,101.70451659999999,
+building,Polygon,3.1429121,101.70437235,
+building,Polygon,3.1462634527152784,101.70069478463058,
+building,Polygon,3.1464582,101.700992,
+building,Polygon,3.1459922000000002,101.7036935,
+building,Polygon,3.1463864239073778,101.70121431801037,
+building,Polygon,3.1461335952972447,101.7011945695415,
+building,Polygon,3.1465550499999972,101.70018404999999,Check In Hotel
+building,Polygon,3.1469455310946914,101.70102614911491,Wisma Anglican
+building,Polygon,3.1470557322968467,101.69675373224052,Bangunan Maybank
+building,Polygon,3.1442522948045633,101.69693616404233,Hotel Malaya
+building,Polygon,3.145186818339854,101.69771707759226,Soon Chiong Feng
+building,Polygon,3.1436244682718577,101.69748314626472,Bangunan Pak Peng
+building,Polygon,3.1437122,101.698867,Kompleks Selangor
+building,Polygon,3.1427853328467887,101.69699295673898,Hotel Mandarin Pacific
+building,Polygon,3.1450739838612147,101.69773682705565,
+building,Polygon,3.142805550687394,101.69722611958024,
+building,Polygon,3.1423292413273543,101.69741419794133,
+building,Polygon,3.1423319003384407,101.69770141519292,
+building,Polygon,3.142304233055591,101.69814283067682,
+building,Polygon,3.1428747867764444,101.69628985315359,
+building,Polygon,3.143024858174868,101.69631248395102,
+building,Polygon,3.1429054749116294,101.69599615754451,Rumah Tumpangan Starlight
+building,Polygon,3.143975701128494,101.69744454511859,
+building,Polygon,3.142640824545271,101.69758411514678,D Loft Hotel
+building,Polygon,3.144240671926791,101.69787779182597,
+building,Polygon,3.1442691373312237,101.69820349945637,
+building,Polygon,3.1434406282952883,101.69841211443246,
+building,Polygon,3.143427414138983,101.69620706692811,
+building,Polygon,3.1427305916600807,101.69671108279964,
+building,Polygon,3.143627474341237,101.69678068736953,
+building,Polygon,3.14422588915401,101.69634727417652,Lee Rubber Building
+building,Polygon,3.1441104511657674,101.6959410536487,
+building,Polygon,3.1438487962975143,101.69634733395988,Plaza First Nationwide
+building,Polygon,3.143473655625154,101.69591684894536,Bangunan Mariamman
+building,Polygon,3.1475472076564146,101.69619782880747,
+building,Polygon,3.146936866631032,101.69635043693434,
+building,Polygon,3.1481731168860057,101.69616046188392,Menara Pacific Place
+building,Polygon,3.1477981880534034,101.69639936442482,Wisma Hamzah Kwong Hing
+building,Polygon,3.1480323018642653,101.69664809896717,Wisma MBSB
+building,Polygon,3.1487325036537857,101.69674995696245,
+building,Polygon,3.143122927711693,101.69950476529374,Rumah BP
+building,Polygon,3.1437851788919406,101.70528918239349,
+building,Polygon,3.1422466206005577,101.70412269943287,
+building,Polygon,3.1422056391971087,101.704803477454,
+building,Polygon,3.1467316724037815,101.70065060819898,Kottu Malai Pillayar Temple
+building,Polygon,3.149845358904536,101.69944528051867,St. John's Cathedral
+building,Polygon,3.1503903919042373,101.69927874062422,
+building,Polygon,3.143659324352155,101.69960301363629,
+building,Polygon,3.1425789697808866,101.69937451373734,
+building,Polygon,3.1431684800348814,101.70050414049831,Stadium Bola Keranjang Malaysia
+building,Polygon,3.1462815705603058,101.69835087873105,
+building,Polygon,3.146116657228953,101.70149167168663,
+building,Polygon,3.1496778631885802,101.70500723533615,Menara Maplelee
+building,Polygon,3.1490690674265136,101.70239733295558,St. Andrew's Presbyterian Church
+building,Polygon,3.1485030558884235,101.70318127600564,
+building,Polygon,3.1483521470068085,101.7045789375239,
+building,Polygon,3.1497169619800633,101.70414017885253,
+building,Polygon,3.1500012738313394,101.70426800555784,Shell
+building,Polygon,3.1495455427624366,101.70434862749977,
+building,Polygon,3.1494499034271124,101.70459056514211,
+building,Polygon,3.1492727796663877,101.70414308657702,
+building,Polygon,3.1490736000000004,101.70436265000001,
+building,Polygon,3.1489994620477475,101.70474100654121,
+building,Polygon,3.1488386999999998,101.70450655,
+building,Polygon,3.148667094310551,101.7040088493551,
+building,Polygon,3.1487849535070342,101.70178282155136,Wisma Budiman
+building,Polygon,3.1507878500000004,101.7044955,
+building,Polygon,3.1504769545203684,101.70482517504084,
+building,Polygon,3.150096129437017,101.70234932588512,
+building,Polygon,3.1507942697132183,101.69917555287161,
+building,Polygon,3.1476397405707353,101.70354315496542,Serenity
+building,Polygon,3.146536225223586,101.7016698180398,
+building,Polygon,3.146593884785801,101.70152120283552,
+building,Polygon,3.146626465874805,101.7006571211691,
+building,Polygon,3.1465931686573203,101.70088136349034,
+building,Polygon,3.14729805262547,101.70052769020207,
+building,Polygon,3.1433158999999997,101.69887424999999,Bangunan Ka Yin Fui Kon
+building,Polygon,3.1430233500000004,101.69887960000001,
+building,Polygon,3.1438615154819427,101.6991994799657,
+building,Polygon,3.1438856778861703,101.69957305552252,Wisma Methodist
+building,Polygon,3.1430551999999996,101.70009275,
+building,Polygon,3.143195849855013,101.70008874489525,Wisma Maba
+building,Polygon,3.1443758500088275,101.69965120023625,
+building,Polygon,3.1450792507118503,101.70016249616792,
+building,Polygon,3.1449870153674286,101.700632723721,
+building,Polygon,3.144900138865691,101.70092021983174,
+building,Polygon,3.1446455063890157,101.70078803333946,
+building,Polygon,3.1444234447810824,101.70101625984732,
+building,Polygon,3.1437302499999977,101.70129519999999,
+building,Polygon,3.1441549383855376,101.7012680665051,
+building,Polygon,3.1435104410384667,101.70107110085142,
+building,Polygon,3.1440201058411525,101.70095024439331,
+building,Polygon,3.142938388819896,101.7019178490639,
+building,Polygon,3.142903923103145,101.70164973451715,
+building,Polygon,3.1432265165650106,101.70161041175322,
+building,Polygon,3.149801077795896,101.69979698209758,
+building,Polygon,3.149209122416899,101.69848733617832,
+building,Polygon,3.150015316645069,101.6975250009764,Wisma Amanahraya II
+building,Polygon,3.1431867332233123,101.69599131119008,
+building,Polygon,3.145918793892831,101.70212524360676,
+building,Polygon,3.1426892333333334,101.69891493333333,
+building,Polygon,3.1424087048047116,101.69917476970937,
+building,Polygon,3.1477817032102835,101.69684232363298,
+building,Polygon,3.148700188507235,101.70387873026601,
+building,Polygon,3.145112757702017,101.69927237770882,
+building,Polygon,3.150806250162089,101.6972551527813,Menara Etiqa
+building,Polygon,3.149372556698801,101.69682061126754,Oriental Building
+building,Polygon,3.1491080579946726,101.69716661439244,
+building,Polygon,3.1498040433845067,101.69788375734555,
+building,Polygon,3.150179472539292,101.69766452212195,LRT Intervention Shaft
+building,Polygon,3.1500727220944356,101.69818885591476,
+building,Polygon,3.1490957499999994,101.69698224999998,
+building,Polygon,3.1445839143227046,101.70021361689756,
+building,Polygon,3.143445733089133,101.69630464958637,
+building,Polygon,3.14562341627347,101.69651365272902,
+building,Polygon,3.1428495360879527,101.70247578541921,Olympic Council of Malaysia Headquaters
+building,Polygon,3.147502111756701,101.70378988077942,
+building,Polygon,3.1474173,101.70380259999999,
+building,Polygon,3.1475794000000006,101.70391589999998,
+building,Polygon,3.1472240499999997,101.7044052,
+building,Polygon,3.146577313060363,101.70408575254231,Western Medical Division
+building,Polygon,3.1463867005172834,101.70453567104634,Chinese Medical Division
+building,Polygon,3.1459161800886037,101.70430300758764,Tung Shin Academy of Nursing
+building,Polygon,3.1492124920724622,101.69635651832472,
+building,Polygon,3.149393932681222,101.69587828754989,
+building,Polygon,3.148914841667858,101.69597620450953,
+building,Polygon,3.146247069974975,101.69709756937813,
+building,Polygon,3.1456638969533235,101.69838560323394,
+building,Polygon,3.1470549919439517,101.69808343714908,
+building,Polygon,3.1471254620897624,101.6980018811159,
+building,Polygon,3.1467333307232908,101.69871459002827,
+building,Polygon,3.1459153358732386,101.69852672788663,
+building,Polygon,3.1501658180898278,101.6960824768897,
+building,Polygon,3.149899258721309,101.69625031846822,Menara OCBC
+building,Polygon,3.1507300008296957,101.69611250421963,
+building,Polygon,3.1503368108809466,101.6962357228598,
+building,Polygon,3.150421591353135,101.6981300659274,
+building,Polygon,3.149314086517792,101.6995257136577,
+building,Polygon,3.1493465487880705,101.70013829118048,
+building,Polygon,3.1493027000000002,101.69882619999998,
+building,Polygon,3.150310156194585,101.69848773235847,
+building,Polygon,3.1502259437533393,101.69852146803747,Bangunan Ming
+building,Polygon,3.1499693592341247,101.69856305014906,
+building,Polygon,3.1473501294003396,101.69763601218301,
+building,Polygon,3.147280977718928,101.69773181724267,
+building,Polygon,3.14639575,101.69691615,
+building,Polygon,3.1452519000000003,101.69882635,
+building,Polygon,3.149275008439831,101.69783226475694,
+building,Polygon,3.1487549500000003,101.69729854999999,
+building,Polygon,3.145180774798535,101.69924903827629,
+building,Polygon,3.149398510220198,101.69642711277233,
+building,Polygon,3.1494582196422307,101.69633955781737,
+building,Polygon,3.149361008616649,101.69629457802169,
+building,Polygon,3.1492627976974363,101.69624578749581,
+building,Polygon,3.1489770017185506,101.69638725919516,
+building,Polygon,3.148858160453035,101.69638619398211,
+building,Polygon,3.149017516682162,101.69643364977253,
+building,Polygon,3.1491095072097663,101.69636861246663,
+building,Polygon,3.1491128978047906,101.69648221601489,
+building,Polygon,3.149082236456072,101.69650821211843,
+building,Polygon,3.149636770973998,101.69633528962169,
+building,Polygon,3.149449748087829,101.69649457593347,
+building,Polygon,3.1492701757214023,101.69663923087631,
+building,Polygon,3.1497389044610182,101.6965675640793,
+building,Polygon,3.1497469603442596,101.69637570164251,
+building,Polygon,3.1495257082411796,101.69657923797546,
+building,Polygon,3.149652459723843,101.6964933716622,
+building,Polygon,3.1496408333595496,101.69666605134687,
+building,Polygon,3.149843184083675,101.6966147846899,
+building,Polygon,3.1499147696926277,101.69663382133405,
+building,Polygon,3.1499808186944738,101.69662176777925,
+building,Polygon,3.150030157430449,101.69662813537131,
+building,Polygon,3.1500095092311553,101.69684607339579,
+building,Polygon,3.1499078753043914,101.69682556233245,
+building,Polygon,3.1498335096703736,101.69679003139345,
+building,Polygon,3.149744605955962,101.6967524577392,
+building,Polygon,3.1497930588345158,101.69677441788728,
+building,Polygon,3.1496100277926953,101.6966964308568,
+building,Polygon,3.149514529164068,101.69663473952475,
+building,Polygon,3.149663319541961,101.6967374053215,
+building,Polygon,3.1474128999999995,101.69694825000002,
+building,Polygon,3.14735165,101.6971888,Wisma BM & Sons
+building,Polygon,3.147802550000002,101.69727705000001,
+building,Polygon,3.14785683876831,101.69760570712899,Bangunan Ehsan
+building,Polygon,3.1475679000000003,101.69789075,Bangunan Lin Ho
+building,Polygon,3.1494332290936273,101.69827420029964,
+building,Polygon,3.1486510733424042,101.69756173965537,
+building,Polygon,3.1481143656578694,101.69789909633647,Wisma Permim
+building,Polygon,3.1488026000000024,101.69811569999999,
+building,Polygon,3.148968483536609,101.6982766958021,
+building,Polygon,3.1485420000000004,101.69820900000002,Bangunan Public
+building,Polygon,3.148129100000003,101.69834375,
+building,Polygon,3.1486305831957386,101.69874914781632,Arenaa Star Tower 2
+building,Polygon,3.148309231078998,101.69939703689904,Bangunan Yee Sang
+building,Polygon,3.148143649642352,101.70141259659933,
+building,Polygon,3.1424674438390894,101.69667162882917,
+building,Polygon,3.1440250251658646,101.70509657123816,
+building,Polygon,3.1416116503535756,101.70068014840626,Merdeka 118
+building,Polygon,3.1505300340066826,101.70429786261454,
+building,Polygon,3.1422483499999956,101.70446994999999,
+building,Polygon,3.1494056000000006,101.70482345,Pavilion Ceylon Hill - Sales Gallery
+building,Polygon,3.141727514406076,101.70271924542472,
+building,Polygon,3.1427677753001624,101.70253438797894,
+building,Polygon,3.143562503213277,101.70232829817554,
+building,Polygon,3.1498141513073756,101.69831169610806,Wisma Allianz
+building,Polygon,3.1498354580001005,101.69866256372576,
+building,Polygon,3.1504580503183957,101.69704471037456,Menara Bank Muamalat
+building,Polygon,3.1500834564378235,101.69695936470657,
+building,Polygon,3.1468269498999635,101.70501518302372,
+building,Polygon,3.1457600058840955,101.69593669879403,
+building,Polygon,3.1464973846985727,101.69972921314177,
+building,Polygon,3.142550028716703,101.70212692574148,
+building,Polygon,3.1417779856033263,101.69870176307018,
+building,Polygon,3.1418551937460286,101.69916011036462,
+building,Polygon,3.14937462884162,101.70055409736628,Menara Olympia
+building,Polygon,3.145029795598747,101.69710688335289,Oriental Bank
+building,Polygon,3.1447892,101.69713250000001,Hotel Malaya Tempat Letak Kereta
+building,Polygon,3.144541411079816,101.69714431618125,Bangunan Luen Heng
+building,Polygon,3.145590280952441,101.7041623547923,
+building,Polygon,3.1464729874640924,101.69763752659402,
+building,Polygon,3.1466879799173526,101.6963869839865,
+building,Polygon,3.147424752887494,101.69940703576096,Menara Maybank
+building,Polygon,3.1484205000000003,101.70018664999998,
+building,Polygon,3.1483151406931227,101.69973918096666,
+building,Polygon,3.150510857430222,101.70494092346037,
+building,Polygon,3.141735472153751,101.69772267826325,
+building,Polygon,3.1444239598074466,101.69917923243626,
+building,Polygon,3.1450568786394126,101.6996772894165,
+building,Polygon,3.1447966236574847,101.69992888985651,Menara Wesley
+building,Polygon,3.144118483030501,101.70139566528294,
+building,Polygon,3.144875451005241,101.70012506138478,
+building,Polygon,3.147908103410753,101.69818297513002,Bangunan Lee Yan Lian
+building,Polygon,3.1416004596047045,101.70064693646444,
+building,Polygon,3.1484716,101.70202359999999,
+building,Polygon,3.1461454002785834,101.70443244854206,
+building,Polygon,3.144410448546299,101.70425767793536,
+building,Polygon,3.1438544811091345,101.70437251556892,The Robertson Residences South Suites
+building,Polygon,3.1441992544963564,101.70445600444094,The Robertson
+building,Polygon,3.144319745991152,101.70458404558893,The Robertson Residences North Suites
+building,Polygon,3.1447608931964077,101.70451505229624,GMBB
+building,Polygon,3.143198989046122,101.70256793888709,OCM Indoor Sports Complex
+building,Polygon,3.1440736203789577,101.69634613692394,Wisma Kwong Siew
+building,Polygon,3.1469817646315192,101.69611366436445,
+building,Polygon,3.1502863999999997,101.69815240000001,Bangunan Ming Annexe
+building,Polygon,3.1498829500000003,101.69739715,Wisma TWL
+building,Polygon,3.1485444138220373,101.69747140591701,
+building,Polygon,3.1491028846074847,101.69797124496283,
+building,Polygon,3.149171649912806,101.69800774877366,
+building,Polygon,3.1492079638559027,101.69804326710073,
+building,Polygon,3.149230658977132,101.69809458309847,
+building,Polygon,3.1492678630300315,101.69812735854711,
+building,Polygon,3.1493052500000016,101.69816225000001,
+building,Polygon,3.149345138918592,101.69819943970322,
+building,Polygon,3.1493851110458353,101.69823661032811,
+building,Polygon,3.150535,101.6981163,
+building,Polygon,3.150485152725491,101.69812180126311,
+building,Polygon,3.1425465926632716,101.7027186381077,Dewan Tan Sri Dato' (Dr) Yeoh Tiong Lay
+building,Polygon,3.1423933908777975,101.70322851937328,
+building,Polygon,3.1422360206917492,101.70312525554034,潘斯里拿汀斯里杨陈开蓉综合教学大楼
+building,Polygon,3.1418947171962675,101.70323497359901,
+building,Polygon,3.1421538311325627,101.70302516859775,
+building,Polygon,3.14222610559869,101.70348532155275,
+building,Polygon,3.142406150000003,101.69827664999998,
+building,Polygon,3.1424004000000005,101.69821665,
+building,Polygon,3.142394499999997,101.69815469999999,
+building,Polygon,3.142388600000002,101.6980928,
+building,Polygon,3.142380949999998,101.69801249999999,
+building,Polygon,3.143333610184073,101.69841565662499,
+building,Polygon,3.1432797305997258,101.69841965653491,
+building,Polygon,3.1432258637572312,101.6984237448692,
+building,Polygon,3.143171982696077,101.69842775704268,
+building,Polygon,3.1431181141493707,101.69843185468824,
+building,Polygon,3.1430642463899514,101.69843592125237,
+building,Polygon,3.1430103862503738,101.69843985900377,
+building,Polygon,3.1429565186072517,101.69844397415667,
+building,Polygon,3.142902639694633,101.69844797950273,
+building,Polygon,3.1428487700791337,101.69845205329955,
+building,Polygon,3.1484638910522738,101.6970640561011,
+building,Polygon,3.1467587730702196,101.69792535048327,
+building,Polygon,3.150433493698874,101.6958994619534,
+building,Polygon,3.150519198483003,101.6962240777873,
+building,Polygon,3.1504668372544464,101.69624719287854,
+building,Polygon,3.15076575,101.6960803,
+building,Polygon,3.1507989974955923,101.69605181903135,
+building,Polygon,3.1508323024658647,101.69602343091898,
+building,Polygon,3.1506801569079292,101.69613374337226,
+building,Polygon,3.1506325594800426,101.69616700484971,
+building,Polygon,3.1505743961267387,101.6961974137648,
+building,Polygon,3.1428030383245975,101.69717306336317,
+building,Polygon,3.1428039717735636,101.69712297813537,
+building,Polygon,3.1433015000000015,101.6992017,Chinese Medical Aid Department
+building,Polygon,3.1423445000000063,101.6972233,
+building,Polygon,3.1423401284244026,101.69727784858871,
+building,Polygon,3.1423357715696,101.6973324014077,
+building,Polygon,3.14232632928671,101.69754390304297,
+building,Polygon,3.144120066888021,101.69837168016926,
+building,Polygon,3.1440634678975203,101.69837506438535,
+building,Polygon,3.1440068683876645,101.69837843013809,
+building,Polygon,3.1439502537817354,101.69838186931153,
+building,Polygon,3.1438936202857213,101.69838518111357,
+building,Polygon,3.143836987382081,101.69838851274969,
+building,Polygon,3.143780355939864,101.69839193213411,
+building,Polygon,3.143723722958529,101.69839523101193,
+building,Polygon,3.1436671240826253,101.6983986147996,
+building,Polygon,3.1436105089570643,101.69840202991254,
+building,Polygon,3.1435538764074344,101.69840536561901,
+building,Polygon,3.1434972437796334,101.69840868569254,
+building,Polygon,3.142352700000001,101.69660425000002,
+building,Polygon,3.142522812320252,101.69655175002256,
+building,Polygon,3.1470753455740748,101.69696152705816,Wisma T K Tang
+building,Polygon,3.1468056958321857,101.6970486092104,
+building,Polygon,3.1483624999999975,101.69763415,
+building,Polygon,3.1486954302421566,101.69760267267215,
+building,Polygon,3.148740523412094,101.69764301775828,
+building,Polygon,3.148784966151788,101.69768412174295,
+building,Polygon,3.1488305935324568,101.69772548951245,
+building,Polygon,3.1488763297869755,101.69776651564604,
+building,Polygon,3.14892125798234,101.69780713734404,
+building,Polygon,3.148966079092433,101.69784786222363,LAVELA KL
+building,Polygon,3.1490109573213423,101.69788853842121,
+building,Polygon,3.1508492500000007,101.6983768,
+building,Polygon,3.148919081670504,101.69660648272428,Wisma Lau Chung
+building,Polygon,3.1484907540555733,101.69709334621679,
+building,Polygon,3.149610952347312,101.69593211939085,
+building,Polygon,3.1460210500341956,101.69604367362378,
+building,Polygon,3.14500584055184,101.69596904731407,
+building,Polygon,3.1448933530658123,101.69587729791363,
+building,Polygon,3.144954925846522,101.69592390046593,
+building,Polygon,3.1479143,101.69765269999999,
+building,Polygon,3.147270739636194,101.69712204049665,
+building,Polygon,3.1474515999999992,101.69698035000002,
+building,Polygon,3.14748925,101.69701155,
+building,Polygon,3.147514808291354,101.69706020321661,
+building,Polygon,3.147555237178256,101.69709358213692,
+building,Polygon,3.1475943609137245,101.69712616434535,
+building,Polygon,3.1476336000000003,101.6971587,
+building,Polygon,3.1476728090009916,101.6971912109032,
+building,Polygon,3.1477119410094305,101.6972237390924,
+building,Polygon,3.1480745,101.69709549999999,
+building,Polygon,3.1477095086453972,101.69660558210904,Bangunan M.S. Ally
+building,Polygon,3.1460573313716975,101.69638395094735,
+building,Polygon,3.146103495176219,101.69667476281981,
+building,Polygon,3.1449145674075587,101.69647924026677,
+building,Polygon,3.142977262729447,101.69628831048536,
+building,Polygon,3.142926503548283,101.696298098653,
+building,Polygon,3.1428224008367014,101.69628181423901,
+building,Polygon,3.1427844190237786,101.69626521146273,
+building,Polygon,3.1506524006903454,101.69809932111801,
+building,Polygon,3.150578416449096,101.69810999115121,
+building,Polygon,3.1498086000000005,101.69732535,Bangunan MOCCIS
+building,Polygon,3.1495707578749528,101.69709023970186,Wisma Lee Rubber
+building,Polygon,3.147621331699852,101.69674165095373,
+building,Polygon,3.1478157999999983,101.69687180000001,
+building,Polygon,3.1478499,101.6969013,
+building,Polygon,3.147883982865441,101.69693079678552,
+building,Polygon,3.1479181171345596,101.69696020321445,
+building,Polygon,3.1479521967897197,101.696989676367,
+building,Polygon,3.148483503432886,101.69645229258025,Menara CCB
+building,Polygon,3.1484378121702044,101.69704219136122,
+building,Polygon,3.1507315506156175,101.69808866869364,
+building,Polygon,3.1508303629853534,101.69807774106907,
+building,Polygon,3.1507772496655932,101.69808298214494,
+building,Polygon,3.1489758472818927,101.69709426604155,Wisma Konwa
+building,Polygon,3.149419658004936,101.69748751436022,
+building,Polygon,3.1493807419950643,101.69744738563978,
+building,Polygon,3.1493417732770674,101.69740727236818,
+building,Polygon,3.1493028420001936,101.69736713562365,
+building,Polygon,3.149263857999806,101.69732706437634,
+building,Polygon,3.149224942000194,101.69728693562364,
+building,Polygon,3.149185973266961,101.69724682237917,
+building,Polygon,3.1491470420053256,101.69720668560754,
+building,Polygon,3.1498284500000002,101.69772275000001,
+building,Polygon,3.149868849999997,101.69768420000001,
+building,Polygon,3.1494903500000015,101.69757205000002,
+building,Polygon,3.1495241000000003,101.69760670000001,
+building,Polygon,3.146107651446644,101.70127810188718,
+building,Polygon,3.147185273904351,101.69641580534173,
+building,Polygon,3.1478410500000003,101.69730800000002,
+building,Polygon,3.1478795499999994,101.69733894999999,
+building,Polygon,3.14791805,101.69736989999998,
+building,Polygon,3.1479565499999995,101.69740084999998,
+building,Polygon,3.147995050000001,101.6974318,
+building,Polygon,3.1480335499999996,101.69746275,
+building,Polygon,3.148072049999999,101.69749369999998,
+building,Polygon,3.145618949526158,101.70089341759692,
+building,Polygon,3.1463225198955174,101.70051861619659,
+building,Polygon,3.1426057,101.6980124,
+building,Polygon,3.1423997593677444,101.69768259620089,
+building,Polygon,3.1425969687942064,101.69765697051976,
+building,Polygon,3.1429154984372056,101.6988815758314,
+building,Polygon,3.1473401825856318,101.6964602154911,
+building,Polygon,3.1475105460372412,101.69731931652714,Bangunan GTK
+building,Polygon,3.1476806384023357,101.69746179186585,
+building,Polygon,3.1487186500000024,101.69726185,
+building,Polygon,3.148684827192132,101.69722767747307,
+building,Polygon,3.147394749999999,101.6972243,Wisma K. Sengoden & Sons
+building,Polygon,3.1473109999999997,101.69715525000001,
+building,Polygon,3.146734506207025,101.69674130841436,
+building,Polygon,3.1470837739414597,101.69612984838263,
+building,Polygon,3.14743085,101.69811625,Kiosk Medan Selera Tun Perak
+building,Polygon,3.1476036506892866,101.69616815687135,
+building,Polygon,3.1473072499999986,101.69644165,
+building,Polygon,3.144573684552195,101.69599917755261,
+building,Polygon,3.1449583333333333,101.69652636666669,
+building,Polygon,3.144823318004498,101.69642209294202,
+building,Polygon,3.1447651773734084,101.69642209914237,
+building,Polygon,3.1446973164586502,101.69646720025993,
+building,Polygon,3.1446386254477483,101.69649161133589,
+building,Polygon,3.144595474529991,101.69649163990447,
+building,Polygon,3.1445536660637865,101.69642089837689,
+building,Polygon,3.1445138270536845,101.6964207394966,
+building,Polygon,3.14447164754194,101.69649107482127,
+building,Polygon,3.144472527503551,101.69634355112552,
+building,Polygon,3.144596222632556,101.69634404738383,
+building,Polygon,3.144639327954511,101.69634435773557,
+building,Polygon,3.1446979250671587,101.69631978970116,
+building,Polygon,3.144232462156681,101.69596890348788,Wisma Hangsam
+building,Polygon,3.1440526240329074,101.6959398947543,
+building,Polygon,3.1439438500000003,101.69593760000001,
+building,Polygon,3.1438838000000002,101.69593635000001,
+building,Polygon,3.143824936901583,101.69595081980738,
+building,Polygon,3.144914406398789,101.69712752741377,Surau Abu Said Al-Khudri
+building,Polygon,3.1450530111304538,101.69689822332984,
+building,Polygon,3.1449357,101.69685519999997,
+building,Polygon,3.1448795000000005,101.69685540000002,
+building,Polygon,3.144993200000001,101.69685500000003,
+building,Polygon,3.144823875174819,101.69685564868554,
+building,Polygon,3.144765374836677,101.69685575461105,
+building,Polygon,3.14470695,101.696856,
+building,Polygon,3.1446489500000006,101.69685620000003,
+building,Polygon,3.1445880015712895,101.69685642483293,
+building,Polygon,3.144633911465894,101.69738054706005,
+building,Polygon,3.1445549236147827,101.69739562529986,
+building,Polygon,3.145071730617914,101.6973005789354,
+building,Polygon,3.144902291376553,101.69733951821618,
+building,Polygon,3.144853148917318,101.69734788698516,
+building,Polygon,3.144709024838925,101.6973786752358,
+building,Polygon,3.1450126689540516,101.69731116849401,
+building,Polygon,3.1449554640880457,101.69732541183892,
+building,Polygon,3.144028168483247,101.69714200077115,
+building,Polygon,3.143818003916189,101.69746242615535,Plaza Petaling
+building,Polygon,3.1434078832402417,101.69750026631036,Pasaraya Dong Teh Mun
+building,Polygon,3.1434501642905293,101.69732632348762,Dong Mun Kopitiam
+building,Polygon,3.1436734725729805,101.69678146360675,
+building,Polygon,3.143715529290635,101.69678196751053,
+building,Polygon,3.1438025950505004,101.6967077928627,
+building,Polygon,3.1438020279391763,101.69676194797314,
+building,Polygon,3.14366658711452,101.69695718032564,
+building,Polygon,3.1438016803024147,101.69681079883932,
+building,Polygon,3.143801372254778,101.6968619357008,
+building,Polygon,3.143800972039153,101.6969101962638,
+building,Polygon,3.143800624205013,101.69695604802676,
+building,Polygon,3.1438003487002724,101.69700436778339,
+building,Polygon,3.143303179076195,101.69753158632093,
+building,Polygon,3.1432438833475835,101.69753014010021,
+building,Polygon,3.143184362284984,101.69753545849684,
+building,Polygon,3.1431830204397735,101.69752215640885,
+building,Polygon,3.1426967875436653,101.69757924257712,
+building,Polygon,3.1428014891294045,101.69755790012002,Wisma BWT
+building,Polygon,3.1427502651189245,101.6975802850267,
+building,Polygon,3.1428581094893477,101.69756918973576,
+building,Polygon,3.142915314998718,101.69756366467436,
+building,Polygon,3.1429688810799896,101.69755742309617,
+building,Polygon,3.143019535449925,101.69755178962444,
+building,Polygon,3.143124922368929,101.69754230400505,
+building,Polygon,3.143069375470285,101.69754670104254,
+building,Polygon,3.144030870671062,101.69744206591318,
+building,Polygon,3.1440763987931493,101.6974377406669,
+building,Polygon,3.1441464271389163,101.69742626976794,
+building,Polygon,3.144222826721812,101.69742378691807,
+building,Polygon,3.1442710499999995,101.69741914999996,
+building,Polygon,3.1443355893114755,101.69740102085349,
+building,Polygon,3.1430789989348544,101.69632025665221,
+building,Polygon,3.1431731009473856,101.69633141045713,
+building,Polygon,3.1432264103647554,101.69633597796756,
+building,Polygon,3.1431271664648595,101.69631612388322,
+building,Polygon,3.1454193001333643,101.69653055242888,
+building,Polygon,3.145738814392708,101.69687417976706,
+building,Polygon,3.145674442263992,101.69697786002058,
+building,Polygon,3.145605157371187,101.69701482505242,
+building,Polygon,3.1455551615699044,101.69704072965715,
+building,Polygon,3.145506473462513,101.69706800555376,
+building,Polygon,3.1454576259817655,101.69709501599668,
+building,Polygon,3.1454107352521805,101.69712273327451,
+building,Polygon,3.145598677588185,101.69676721892749,
+building,Polygon,3.145344669168755,101.69683117273014,The Rubber Trade Association Of Selangor & Pahang
+building,Polygon,3.1454045901489494,101.69680740946795,
+building,Polygon,3.1455226372534453,101.69678321502433,
+building,Polygon,3.145463067050635,101.69679570599881,
+building,Polygon,3.145663361419539,101.69671155536153,
+building,Polygon,3.145722691196475,101.69670760994262,
+building,Polygon,3.1457926992547,101.69670336083283,
+building,Polygon,3.1454379000000015,101.696269,Pencawang Elektrik Sin Sze Si Ya Temple
+building,Polygon,3.1457529265231083,101.69601627856107,
+building,Polygon,3.1457439480290796,101.69611767639306,
+building,Polygon,3.1466052103003,101.69639636400599,
+building,Polygon,3.146554894948398,101.69638260641271,
+building,Polygon,3.1465000839899417,101.69639241468667,
+building,Polygon,3.1464382328325304,101.69639759618185,
+building,Polygon,3.1463630184888327,101.69640631542394,
+building,Polygon,3.1462875430750334,101.69638461439604,
+building,Polygon,3.1462131880841695,101.69636926952536,
+building,Polygon,3.146480334374311,101.69609890565661,
+building,Polygon,3.146420480232989,101.69610298840671,
+building,Polygon,3.1462367504722493,101.69607178208258,
+building,Polygon,3.146078249620203,101.6960449176901,
+building,Polygon,3.1461304999999995,101.69605394999998,
+building,Polygon,3.1462944992339357,101.69608101857106,
+building,Polygon,3.1463573,101.69609155,
+building,Polygon,3.1465389787967677,101.69609418868299,
+building,Polygon,3.1495666499999997,101.69812045,
+building,Polygon,3.1491445000000007,101.69769245,
+building,Polygon,3.1470320767313997,101.69612420863831,
+building,Polygon,3.1467902069865246,101.69786728821032,
+building,Polygon,3.1482317131764836,101.69845893143761,Bangunan Persatuan Hokkien Selangor
+building,Polygon,3.1497655000000004,101.69785470000001,
+building,Polygon,3.1497310000000005,101.69781930000002,
+building,Polygon,3.1496964999999997,101.69778385,
+building,Polygon,3.1496620499999994,101.69774840000001,
+building,Polygon,3.1496275999999996,101.69771299999998,
+building,Polygon,3.1495930999999993,101.6976776,
+building,Polygon,3.1495586,101.69764215000002,
+building,Polygon,3.146152650442216,101.69905102202583,Cahaya Suria
+building,Polygon,3.1465260253368115,101.69682162409103,
+building,Polygon,3.148213219145699,101.69915651021427,lyf Chinatown Kuala Lumpur
+building,Polygon,3.1484116567219536,101.69777201886065,
+building,Polygon,3.14844425,101.69780060000001,
+building,Polygon,3.14847684325373,101.69782923117404,
+building,Polygon,3.148509400000002,101.69785789999999,
+building,Polygon,3.14854195674627,101.69788656882594,
+building,Polygon,3.1485745499999975,101.6979152,
+building,Polygon,3.1486071432537295,101.69794383117406,
+building,Polygon,3.1486397000000004,101.69797249999999,
+building,Polygon,3.1486722567219534,101.69800111886065,
+building,Polygon,3.1487048500000006,101.69802975000003,
+building,Polygon,3.1487374432780464,101.69805838113933,
+building,Polygon,3.1487700000000003,101.69808705,
+building,Polygon,3.148735101908574,101.69837696613038,Wisma Anixi
+building,Polygon,3.148797999999999,101.69843045000002,
+building,Polygon,3.1417732499999995,101.69819374999999,Yu Hotel Chinatown (YuYan Café & Hotel)
+building,Polygon,3.1418535,101.69818605,
+building,Polygon,3.1419049500000003,101.69818110000003,
+building,Polygon,3.141957,101.69817610000001,
+building,Polygon,3.1420060000000003,101.69817139999999,
+building,Polygon,3.14205221919687,101.69816694027344,
+building,Polygon,3.142098381101999,101.69816266291275,
+building,Polygon,3.1421442999999996,101.69815819999998,
+building,Polygon,3.1421950499999998,101.69815335,
+building,Polygon,3.1422502,101.69814805,
+building,Polygon,3.149246400395928,101.69691054861187,
+building,Polygon,3.1488183000000003,101.69667980000001,
+building,Polygon,3.147501975730356,101.69619316664742,
+building,Polygon,3.1473960183117686,101.69617522588074,
+building,Polygon,3.1474490079098256,101.69618515394183,
+building,Polygon,3.1473446414385813,101.69616960055244,
+building,Polygon,3.1472947322258857,101.69616261615464,
+building,Polygon,3.1472424401208285,101.69615403786761,
+building,Polygon,3.1471893796838635,101.69614663698448,
+building,Polygon,3.147136766761443,101.69613910701274,
+building,Polygon,3.149239587077568,101.69779769071184,
+building,Polygon,3.145797278584086,101.70258005002806,Bangunan Chong Keat
+building,Polygon,3.145828601716652,101.7023814391155,
+building,Polygon,3.1457226450957783,101.70298230258761,
+building,Polygon,3.1459296660388563,101.70331878344236,
+building,Polygon,3.1459396417915086,101.70325325434769,
+building,Polygon,3.1459496951208217,101.70318773127785,
+building,Polygon,3.1459596909236427,101.7031222514243,
+building,Polygon,3.14590236671315,101.70343403227793,
+building,Polygon,3.1462087707914668,101.70277630887253,Gurdwara Sahib Mainduab
+building,Polygon,3.1469832775863074,101.6963775317675,
+building,Polygon,3.1470334977476906,101.69638702820416,
+building,Polygon,3.1470838271449653,101.69639648197094,
+building,Polygon,3.147135077160571,101.69640618186806,
+building,Polygon,3.1473392500000013,101.69703865,
+building,Polygon,3.147399658977872,101.6970406536066,
+building,Polygon,3.14618285,101.696063,
+building,Polygon,3.147923132886907,101.69961581452378,
+building,Polygon,3.147683112764424,101.69967979067879,
+building,Polygon,3.148015568867876,101.69986201472733,
+building,Polygon,3.146580889138177,101.70030896197224,
+building,Polygon,3.145061012321357,101.69598936832266,
+building,Polygon,3.1434668297538595,101.69679721354808,
+building,Polygon,3.143071461888578,101.6959902483126,
+building,Polygon,3.143022910029728,101.69599306298055,
+building,Polygon,3.1495292095598737,101.69808331314879,
+building,Polygon,3.1494922127933753,101.69804650960744,
+building,Polygon,3.1494558909609776,101.69801043621912,
+building,Polygon,3.1494205363565313,101.6979753911308,
+building,Polygon,3.149384194925359,101.69793869486458,
+building,Polygon,3.1493459902669656,101.69790153679956,
+building,Polygon,3.1493096499999997,101.69786604999999,
+building,Polygon,3.141765250123069,101.69592897105201,
+building,Polygon,3.141755473098586,101.69613535728392,
+building,Polygon,3.1472330363172114,101.69685509563504,
+building,Polygon,3.1490807,101.69762795000001,
+building,Polygon,3.1490400000000007,101.69758675,
+building,Polygon,3.14899926059747,101.69754561162918,
+building,Polygon,3.1489585500000006,101.69750445000001,
+building,Polygon,3.1489178393881105,101.69746323839159,
+building,Polygon,3.1488771,101.69742205,
+building,Polygon,3.14883636059747,101.6973809116292,
+building,Polygon,3.14879565,101.69733975000001,
+building,Polygon,3.147797896524899,101.69755761043032,
+building,Polygon,3.1477588615976635,101.69752560813413,
+building,Polygon,3.1477197500000007,101.6974937,
+building,Polygon,3.145547388717304,101.69600194273983,
+building,Polygon,3.1457481036411745,101.69606668989209,
+building,Polygon,3.1471249052949037,101.69689336519986,
+building,Polygon,3.1476418486425533,101.69792936837162,Wisma Kemayan
+building,Polygon,3.146444105529729,101.69736958017084,
+building,Polygon,3.146858428835519,101.69716713898286,Bangunan Heng Leong
+building,Polygon,3.146841921346011,101.69720515674264,
+building,Polygon,3.146326215163995,101.69782993616191,Wisma Teo Guan Lee
+building,Polygon,3.1468225000000003,101.69724625000002,
+building,Polygon,3.146422969608798,101.69730873095212,
+building,Polygon,3.146900053018646,101.69779739603015,
+building,Polygon,3.1492541999999997,101.6988788,Beacon House
+building,Polygon,3.148938215982665,101.69825015469495,
+building,Polygon,3.14861595,101.6982738,
+building,Polygon,3.1451187982365907,101.69599218727694,
+building,Polygon,3.145602924467038,101.69600144717938,
+building,Polygon,3.1454356616975727,101.6960005904617,
+building,Polygon,3.1454918392177182,101.69599984884407,
+building,Polygon,3.1453819128814815,101.69599681632177,
+building,Polygon,3.146656118667756,101.69744094314439,
+building,Polygon,3.1464285074917555,101.69689495472417,
+building,Polygon,3.1457685000000004,101.6962514,
+building,Polygon,3.145738795812148,101.69629137199436,
+building,Polygon,3.1451729360205354,101.69599576184233,
+building,Polygon,3.1452240659360946,101.69599376878443,
+building,Polygon,3.1452772326224254,101.6959949063368,
+building,Polygon,3.14833231428891,101.6976664406464,
+building,Polygon,3.1490742486229544,101.69855494910232,Sri Ebenezen
+building,Polygon,3.1481594048954764,101.69785105289883,
+building,Polygon,3.1481881857110885,101.6978202593536,
+building,Polygon,3.1482170000000003,101.6977895,
+building,Polygon,3.148245864257967,101.69775874062516,
+building,Polygon,3.1482746857110904,101.6977279593536,
+building,Polygon,3.1483034999999995,101.69769720000001,
+building,Polygon,3.14804556868892,101.69830424014754,
+building,Polygon,3.1471382547726785,101.69741008628492,
+building,Polygon,3.1462760801252423,101.69794796037456,
+building,Polygon,3.146449219989632,101.69684389922452,Bangunan Fung Keong
+building,Polygon,3.1471688500000035,101.69736995000001,
+building,Polygon,3.1482468,101.69794945,
+building,Polygon,3.1490351000000003,101.69833490000003,Wisma Teh Wan Sang
+building,Polygon,3.1490036539098885,101.69861343118893,
+building,Polygon,3.1482837912824477,101.69798198371844,
+building,Polygon,3.148475502271023,101.6986215752511,The Toffee
+building,Polygon,3.148781422252687,101.69887315906459,Arenaa Star Tower 1
+building,Polygon,3.1484820500000006,101.69815655000002,
+building,Polygon,3.1484404903466197,101.69811993495014,
+building,Polygon,3.1483990592838706,101.69808351554363,
+building,Polygon,3.1483587500000003,101.69804799999999,
+building,Polygon,3.1483210999999995,101.69801485,
+building,Polygon,3.148878589253842,101.69849898582586,
+building,Polygon,3.1488382013237666,101.6984647033987,
+building,Polygon,3.1491043056581116,101.69839528502413,
+building,Polygon,3.1491392792894732,101.69842592442221,
+building,Polygon,3.1491742292852183,101.69845662443073,
+building,Polygon,3.1488460050054945,101.69816962106613,
+building,Polygon,3.1488773000000014,101.69819695,
+building,Polygon,3.1489078999999998,101.69822369999999,
+building,Polygon,3.14816484981495,101.69837502899959,
+building,Polygon,3.1431243376849958,101.69599392950991,
+building,Polygon,3.143250151844377,101.69599195276525,
+building,Polygon,3.1468265499999997,101.69781959999999,
+building,Polygon,3.146901271655168,101.69772144302775,
+building,Polygon,3.1463748653634975,101.69696433967232,
+building,Polygon,3.1465760867160983,101.69710329249945,
+building,Polygon,3.1469815452273218,101.69761601371508,
+building,Polygon,3.147012879552499,101.69757483151776,
+building,Polygon,3.1470442204475018,101.69753366848227,Wisma Malik
+building,Polygon,3.147075554772678,101.69749248628493,
+building,Polygon,3.147106945227318,101.69745131371509,
+building,Polygon,3.146942433924611,101.69766731076207,Wisma Eaindra
+building,Polygon,3.1465142083636146,101.69760068410535,
+building,Polygon,3.1465581573215338,101.69756577599891,
+building,Polygon,3.1466044354658607,101.69749995510927,Wisma Malik
+building,Polygon,3.1467234277647376,101.69736049398594,
+building,Polygon,3.14675726904948,101.69732259320683,
+building,Polygon,3.1467908813440464,101.69728385711774,
+building,Polygon,3.1466920004910697,101.69740250507876,
+building,Polygon,3.14635605522853,101.6972191500543,
+building,Polygon,3.146102288007249,101.6970110455622,
+building,Polygon,3.1461455470202306,101.6969810948321,
+building,Polygon,3.1462457560069907,101.69694678833699,
+building,Polygon,3.1462010952292707,101.69697565950122,
+building,Polygon,3.1462893686900064,101.69691854269497,
+building,Polygon,3.1466026503257996,101.69679914835241,
+building,Polygon,3.1466505133674967,101.69677815317138,
+building,Polygon,3.1466929878539243,101.69675960022927,
+building,Polygon,3.1461808666666666,101.69773386666668,
+building,Polygon,3.1461692999999995,101.69767039999998,
+building,Polygon,3.146140126253497,101.6976191397649,
+building,Polygon,3.146111063486584,101.69756785398583,
+building,Polygon,3.1460672999999986,101.697491,
+building,Polygon,3.1460235365134195,101.69741414601417,
+building,Polygon,3.1459944634865837,101.69736285398584,
+building,Polygon,3.1459652602458212,101.69731160625308,
+building,Polygon,3.1459213557366192,101.69723440684645,
+building,Polygon,3.14583237794163,101.69719815852078,
+building,Polygon,3.1459473166227006,101.6971702000735,
+building,Polygon,3.1460417999999986,101.69830505000002,
+building,Polygon,3.14460025,101.6985087,
+building,Polygon,3.1443418711329523,101.69786776642495,
+building,Polygon,3.1463085499999996,101.69789850000001,
+building,Polygon,3.1432217500000004,101.69676674999998,
+building,Polygon,3.1451992267419366,101.69850905621017,
+building,Polygon,3.1460822200031044,101.69824348970054,
+building,Polygon,3.146113427710897,101.69819585894007,
+building,Polygon,3.14614385,101.69814960000001,
+building,Polygon,3.14617547047895,101.69810143998093,
+building,Polygon,3.1462089312621724,101.69805036103386,
+building,Polygon,3.146243019747884,101.6979984895513,
+building,Polygon,3.14664535595204,101.69817263345762,
+building,Polygon,3.1468050523925606,101.69844011517272,
+building,Polygon,3.146059065367356,101.69806035963998,Medan Selera Madani Leboh Pudu
+building,Polygon,3.1439996259376075,101.69593870665796,
+building,Polygon,3.1437164,101.69594855000001,
+building,Polygon,3.1437701239902025,101.69594974723303,
+building,Polygon,3.146187263040424,101.7009021773864,
+building,Polygon,3.149504651347954,101.69860727302466,
+building,Polygon,3.149458499999999,101.69865725000001,
+building,Polygon,3.14938025,101.69874209999999,
+building,Polygon,3.1444847278469936,101.69686224715593,
+building,Polygon,3.1496793712778555,101.69875995761085,
+building,Polygon,3.1422810284209035,101.6977010458608,
+building,Polygon,3.1422324725197677,101.69770310394635,
+building,Polygon,3.142156121814421,101.69769707628458,
+building,Polygon,3.142075642626042,101.69771991483547,
+building,Polygon,3.1420147244661325,101.69769889138368,
+building,Polygon,3.141904582322236,101.69770420401835,
+building,Polygon,3.1418487488762357,101.69770997882601,
+building,Polygon,3.1417918987989815,101.69771602372872,
+building,Polygon,3.1417428112444337,101.69782360534325,
+building,Polygon,3.1419590732207365,101.69770046751434,
+building,Polygon,3.1451305037785677,101.69772731971658,
+building,Polygon,3.145163709357246,101.6979299777916,
+building,Polygon,3.1449010088970333,101.69777151361133,
+building,Polygon,3.1439331274068034,101.69676992053805,
+building,Polygon,3.1451974990753366,101.69845835515032,
+building,Polygon,3.1451741099186297,101.69812606291377,
+building,Polygon,3.1445594193339232,101.69784022955051,
+building,Polygon,3.144671753896405,101.69781842713455,
+building,Polygon,3.1447817566937766,101.69779114034729,
+building,Polygon,3.142789429992267,101.69671296150383,
+building,Polygon,3.142843470007733,101.69671973849618,
+building,Polygon,3.1428975288367313,101.69672638152294,
+building,Polygon,3.1429515500000003,101.69673315,
+building,Polygon,3.1430055711632674,101.69673991847705,
+building,Polygon,3.1430596299922673,101.69674656150383,
+building,Polygon,3.1431136688500345,101.69675335849035,
+building,Polygon,3.143167729992323,101.69676001151925,
+building,Polygon,3.147694668480954,101.7045902432013,
+building,Polygon,3.1451777394288216,101.69817086710249,
+building,Polygon,3.1451808150786627,101.69821610893362,
+building,Polygon,3.145183844117784,101.69826364808377,
+building,Polygon,3.145187879741694,101.69831293680564,
+building,Polygon,3.1451913490227694,101.69836225864302,
+building,Polygon,3.145167072329921,101.6980006794809,
+building,Polygon,3.145171501464344,101.69807972305436,
+building,Polygon,3.1441127221755014,101.7036817751721,Cahayasuara
+building,Polygon,3.1433835965024906,101.70372240094031,
+building,Polygon,3.143057852763895,101.70351589374721,
+building,Polygon,3.1432144874423624,101.70334491671906,
+building,Polygon,3.1434548420407418,101.7032228693262,
+building,Polygon,3.1437790319792223,101.7032118512908,
+building,Polygon,3.145612677071881,101.7047986522814,
+building,Polygon,3.1462900107702403,101.7006150452845,
+building,Polygon,3.143937778989331,101.69709988354779,
+building,Polygon,3.1439371984758044,101.6970641287381,
+building,Polygon,3.1439365730622946,101.69702732362938,
+building,Polygon,3.143935973137292,101.69699052385292,
+building,Polygon,3.143935398484025,101.69695372924242,
+building,Polygon,3.1439347984863057,101.69691692938218,
+building,Polygon,3.14402930069095,101.69719512753562,
+building,Polygon,3.1439342231457776,101.69688012442067,
+building,Polygon,3.1439183233592307,101.69732541874235,
+building,Polygon,3.1452008988371225,101.69882822708053,
+building,Polygon,3.1451618632563796,101.70288087823774,
+building,Polygon,3.1426941037833367,101.69809352297939,
+building,Polygon,3.1449603728422844,101.69776159730851,
+building,Polygon,3.145018135863211,101.697748580945,
+building,Polygon,3.146028233630744,101.70493418348265,
+building,Polygon,3.1426201257249633,101.69914463335438,
+building,Polygon,3.1438552839747484,101.69768043390238,
+building,Polygon,3.1446696999999997,101.69798705,
+building,Polygon,3.144592849999993,101.6980551,
+building,Polygon,3.14454955,101.69801355,
+building,Polygon,3.1445992205542623,101.69843677543325,
+building,Polygon,3.1445973735509503,101.69830017539628,
+building,Polygon,3.1445983769446677,101.6983702746007,
+building,Polygon,3.144293329504706,101.69787205101565,
+building,Polygon,3.1427494512122585,101.69808600451532,
+building,Polygon,3.1428022182058806,101.69807869350625,
+building,Polygon,3.142857537011287,101.69807090780614,
+building,Polygon,3.1429128496504597,101.69806332780635,
+building,Polygon,3.142968168559719,101.69805554345673,
+building,Polygon,3.1430235186805406,101.69804779343978,
+building,Polygon,3.1430788380143877,101.69804000935423,
+building,Polygon,3.1431341689589583,101.69803234297926,
+building,Polygon,3.143189519085315,101.69802459296156,
+building,Polygon,3.143244818578123,101.69801687357977,
+building,Polygon,3.1433001200129955,101.69800916198552,
+building,Polygon,3.1433554694739776,101.69800144290717,
+building,Polygon,3.1434107888884757,101.69799364209369,
+building,Polygon,3.1434661197752827,101.69798594254875,
+building,Polygon,3.143521450437883,101.69797829220887,
+building,Polygon,3.1435767700157418,101.69797054283127,
+building,Polygon,3.1436320898474506,101.69796274322513,
+building,Polygon,3.143687420334773,101.69795504247045,
+building,Polygon,3.143742771377023,101.6979473122324,
+building,Polygon,3.1437980697299905,101.69793962192604,
+building,Polygon,3.143853370774099,101.69793189240892,
+building,Polygon,3.1439087209244976,101.69792414238789,
+building,Polygon,3.143964042406097,101.69791636477045,
+building,Polygon,3.1440193712818822,101.69790869191628,
+building,Polygon,3.144074721439775,101.69790094189416,
+building,Polygon,3.1441300499097156,101.69789326773409,
+building,Polygon,3.14418534355506,101.69788546629825,
+building,Polygon,3.143321305837496,101.70507916018141,
+building,Polygon,3.1432727339854987,101.70505321408014,
+building,Polygon,3.1432241500000004,101.70502725,
+building,Polygon,3.1431755601808202,101.70500127572333,
+building,Polygon,3.143127005837495,101.70497526018143,
+building,Polygon,3.143078394162505,101.7049493398186,
+building,Polygon,3.1430298398191807,101.70492332427665,
+building,Polygon,3.1432450983275033,101.70456175033722,
+building,Polygon,3.1432937000000005,101.70458769999999,
+building,Polygon,3.1433423057924714,101.70461361022596,
+building,Polygon,3.143439500000001,101.7046655,
+building,Polygon,3.1433908942075277,101.70463958977405,
+building,Polygon,3.1435366942075276,101.70471738977403,
+building,Polygon,3.143585445469811,101.70474333472171,
+building,Polygon,3.1436379074033005,101.70477141015247,
+building,Polygon,3.1426556372118064,101.70435886179645,
+building,Polygon,3.141277696494224,101.7015938688822,118 Mall
+building,Polygon,3.142598187495953,101.69795152721696,
+building,Polygon,3.1436452000000052,101.69767640000002,POS Kawalan Jalan Petaling
+building,Polygon,3.14414505,101.69886650000001,Bangunan Persatuan Hainan Selangor Dan Wilayah Persekutuan
+building,Polygon,3.144292561386368,101.69854551378442,
+building,Polygon,3.144288662097586,101.69848850721134,
+building,Polygon,3.1442847604911313,101.6984315006886,
+building,Polygon,3.144280861245025,101.69837449476175,
+building,Polygon,3.144276987212278,101.69831751096581,
+building,Polygon,3.144273009515475,101.69826051368321,
+building,Polygon,3.1434605500000004,101.70408275000003,
+building,Polygon,3.1434115344803684,101.70395882425709,
+building,Polygon,3.1427695919973866,101.70386537922352,
+building,Polygon,3.143070773942286,101.7039271573907,
+building,Polygon,3.1451483999999996,101.69883014999999,
+building,Polygon,3.1450937500000005,101.69883215,
+building,Polygon,3.1450390999999995,101.69883415,
+building,Polygon,3.144984451274485,101.69883612307719,
+building,Polygon,3.1449298,101.6988381,
+building,Polygon,3.1448751499999994,101.6988401,
+building,Polygon,3.1448205,101.69884209999998,
+building,Polygon,3.1447658499999993,101.69884409999999,
+building,Polygon,3.144711200000001,101.69884610000001,
+building,Polygon,3.1446565499999997,101.69884809999999,
+building,Polygon,3.1446019217960846,101.6988500253888,
+building,Polygon,3.1445472769298557,101.6988521015457,
+building,Polygon,3.1444926230701444,101.69885399845428,
+building,Polygon,3.1444379769298565,101.69885610154573,
+building,Polygon,3.14438335,101.69885804999998,
+building,Polygon,3.1443287000000004,101.69886005000001,
+building,Polygon,3.1442127,101.6988642,Wisma Chak Kai
+building,Polygon,3.1430073129130607,101.7044106200845,
+building,Polygon,3.1430570000000007,101.7044371,
+building,Polygon,3.143106687086939,101.70446357991548,
+building,Polygon,3.1431563129130606,101.70449012008453,
+building,Polygon,3.142681800000001,101.70424435000002,
+building,Polygon,3.142739099999999,101.7042762,
+building,Polygon,3.14279668547401,101.70430818433611,
+building,Polygon,3.1428545144464453,101.70434036583758,
+building,Polygon,3.1434012987315914,101.70302651602329,
+building,Polygon,3.14257235,101.70468895000002,
+building,Polygon,3.14261695,101.70471264999999,
+building,Polygon,3.1426615499999992,101.70473634999999,
+building,Polygon,3.14270615,101.70476004999999,
+building,Polygon,3.142750711510901,101.70478372319471,
+building,Polygon,3.1427952999999995,101.70480735,
+building,Polygon,3.1428399,101.70483105,
+building,Polygon,3.1428844884806026,101.70485472683106,
+building,Polygon,3.1421973000000047,101.70456045,
+building,Polygon,3.1422225,101.70451575000001,
+building,Polygon,3.14200375,101.7046878,
+building,Polygon,3.142057199999999,101.7047185,
+building,Polygon,3.142108050000001,101.70474734999999,
+building,Polygon,3.1421580999999996,101.70477600000001,
+building,Polygon,3.1425357454962315,101.705008437911,
+building,Polygon,3.14259795,101.70504195000001,
+building,Polygon,3.1426601500000007,101.70507545000001,
+building,Polygon,3.150379906457839,101.69961910559172,
+building,Polygon,3.1501197401600485,101.69994164439802,
+building,Polygon,3.150716099999998,101.6985339,
+building,Polygon,3.1433098499999987,101.70162909999999,
+building,Polygon,3.1436612999999998,101.7015752,
+building,Polygon,3.1430628477339124,101.70160949996611,
+building,Polygon,3.1427801824925075,101.70184494788172,Pusat Latihan Vokasional YWCA
+building,Polygon,3.1439069999999996,101.70104775000003,
+building,Polygon,3.143652249999998,101.69886465,
+building,Polygon,3.143877924479917,101.69886402970978,
+building,Polygon,3.1431247999999994,101.69887775,
+building,Polygon,3.1430745000000004,101.69887865,
+building,Polygon,3.142970651453994,101.6988805741125,
+building,Polygon,3.14334295,101.69957645000001,ISSACHAR City Prayer Tower
+building,Polygon,3.1461607100869533,101.70098126680632,
+building,Polygon,3.1479454999999996,101.6992142,
+building,Polygon,3.14640785,101.70023534999997,
+building,Polygon,3.14648603085046,101.7006471989874,
+building,Polygon,3.1462040863484617,101.70085257999264,
+building,Polygon,3.146222411944278,101.7008005106832,
+building,Polygon,3.1462407705121382,101.70074841637594,
+building,Polygon,3.143067150000003,101.699117,
+building,Polygon,3.143475125859109,101.69925075859594,
+building,Polygon,3.1437939999999998,101.69911090000001,
+building,Polygon,3.142347931269267,101.7027720478269,
+building,Polygon,3.1422662939516934,101.70246198552918,
+building,Polygon,3.1444480287881746,101.70078423468975,
+building,Polygon,3.1420625433526856,101.6973315237471,
+building,Polygon,3.1420086267456817,101.69733203398806,
+building,Polygon,3.1419546969190364,101.69733262499278,Wisma Persatuan Hing An
+building,Polygon,3.1419007696394794,101.69733322517067,Wisma Persatuan Wui Leng Selangor & KL
+building,Polygon,3.1418468799623023,101.69733367150936,Wisma Kin Cho Hong Sel
+building,Polygon,3.141792952993591,101.69733425415824,
+building,Polygon,3.1417390337687183,101.69733474959318,
+building,Polygon,3.1426355999999998,101.69825445000002,
+building,Polygon,3.1426281000000023,101.69819395,
+building,Polygon,3.1426206626511166,101.69813342277368,
+building,Polygon,3.1426132,101.69807289999999,
+building,Polygon,3.1465787000000005,101.70063890000002,
+building,Polygon,3.1459536104988257,101.70202113490102,
+building,Polygon,3.149496669362646,101.70104791020292,Pencawang Elektrik Bukit Nenas Carpark
+building,Polygon,3.147162935724818,101.69993409712342,
+building,Polygon,3.1508958523348087,101.70037183694288,
+building,Polygon,3.150826861734032,101.69968570312656,
+building,Polygon,3.146265899999999,101.70137329999999,
+building,Polygon,3.146097699999999,101.70253454999998,Bangunan Karpal Singh
+building,Polygon,3.1458466580595514,101.70233186377975,
+building,Polygon,3.145864748819047,101.70228023925188,
+building,Polygon,3.1458827336813395,101.7022285802051,
+building,Polygon,3.145900771197587,101.70217692100194,
+building,Polygon,3.1458035527296104,101.70250682040752,
+building,Polygon,3.1478163500000007,101.70013274999998,
+building,Polygon,3.1470285473546467,101.70042018462286,
+building,Polygon,3.148006972663559,101.6989500986933,
+building,Polygon,3.1498992499999976,101.70190794999999,Dataran Meranti
+building,Polygon,3.1498023182826067,101.7018170651972,Surau
+building,Polygon,3.149284350000003,101.69990134999999,
+building,Polygon,3.1438114157764563,101.69931658791471,KL Chinese Methodist Church Education Centre
+building,Polygon,3.1433214480375886,101.69975262119526,
+building,Polygon,3.144459000000001,101.69926664999998,
+building,Polygon,3.1431213,101.69921570000001,Pencawang Elektrik Jalan Davidson
+building,Polygon,3.14630935,101.70130929999999,
+building,Polygon,3.1463505760053216,101.70126658201536,
+building,Polygon,3.1468687999999996,101.70058815,Gerai Bunga Jalan Pudu Lama
+building,Polygon,3.1468068965125617,101.70037958077314,
+building,Polygon,3.146364298285967,101.70112096554394,
+building,Polygon,3.146395422347046,101.70107815362894,
+building,Polygon,3.1464275286525174,101.70103419706177,
+building,Polygon,3.1466685979345237,101.70141263324564,
+building,Polygon,3.146700097926502,101.70136878325681,
+building,Polygon,3.146731569727051,101.70132493659116,
+building,Polygon,3.1467631260055837,101.70128117987161,
+building,Polygon,3.1467945979022556,101.70123733329059,
+building,Polygon,3.1468260698538826,101.70119348673228,
+building,Polygon,3.146857597836478,101.70114968327631,
+building,Polygon,3.1468890978282875,101.7011058332877,
+building,Polygon,3.1460814000000004,101.70289215000001,
+building,Polygon,3.1459943,101.70306550000002,
+building,Polygon,3.146780627073751,101.70272381204667,Pencawang Elektrik Istana Pahang
+building,Polygon,3.1460294177797365,101.70382256745764,
+building,Polygon,3.1457138614558118,101.70303337816125,
+building,Polygon,3.145700472400237,101.70312092423397,
+building,Polygon,3.1457634294736807,101.70286691294353,
+building,Polygon,3.14577109765242,101.70281151559004,
+building,Polygon,3.1457758098564543,101.70275548741091,
+building,Polygon,3.145785252324035,101.70270317516467,
+building,Polygon,3.145787687686271,101.70265198517085,
+building,Polygon,3.1476073500000004,101.70157105000001,Pencawang Pembahagian Utama Exchange Square
+building,Polygon,3.1477596155579097,101.70140407807389,
+building,Polygon,3.1426531867922534,101.69908475377159,
+building,Polygon,3.1423279517792984,101.69906696510209,
+building,Polygon,3.148230220116836,101.7018312525094,
+building,Polygon,3.148079791616815,101.70199464594941,
+building,Polygon,3.148541892935411,101.7015425194258,
+building,Polygon,3.147535270517066,101.7021420568929,
+building,Polygon,3.1478509453516237,101.70177854421968,
+building,Polygon,3.1488285499999997,101.70288165,
+building,Polygon,3.1488713976795553,101.70275612944671,
+building,Polygon,3.1492672379404802,101.70216759077739,
+building,Polygon,3.1488095500841307,101.70270616664749,
+building,Polygon,3.1498303999999995,101.70362095,
+building,Polygon,3.142632076112363,101.69592862783857,
+building,Polygon,3.145868640752447,101.70484935895446,
+building,Polygon,3.145950940852223,101.70468643677432,
